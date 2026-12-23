@@ -1,0 +1,213 @@
+{
+  "snapshot": {
+    "backend": {
+      "pid": 85,
+      "backend_start": "2026-12-23T01:01:44.427373+00:00",
+      "client_addr": "10.244.0.7"
+    },
+    "items": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "79fbf58bf"
+          },
+          "name": "api-79fbf58bf-rrlk8",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-79fbf58bf",
+              "uid": "92addfb5-e6cd-40f7-8945-a480c27d3543"
+            }
+          ],
+          "uid": "4013f562-f9b6-4f54-853d-2dc7e8980d45"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.7",
+          "startTime": "2026-12-23T01:01:43Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "deletionTimestamp": "2026-12-23T01:02:14Z",
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f88fc49cd"
+          },
+          "name": "api-7f88fc49cd-qh24z",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-7f88fc49cd",
+              "uid": "cc2b1203-bc14-4c7f-84ad-4a54eeb697ef"
+            }
+          ],
+          "uid": "d97f7a47-0909-4716-af48-16a884213fcc"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Succeeded",
+          "podIP": "10.244.0.6",
+          "startTime": "2026-12-23T01:01:43Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "db"
+          },
+          "name": "db",
+          "namespace": "trial-close",
+          "uid": "bab513ae-4a24-4a00-8eaa-fec4d39380df"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.5",
+          "startTime": "2026-12-23T01:01:16Z"
+        }
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "79fbf58bf"
+          },
+          "name": "api-79fbf58bf",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "6cc06700-dbd5-4470-b2b4-7ebb4c08a523"
+            }
+          ],
+          "uid": "92addfb5-e6cd-40f7-8945-a480c27d3543"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f88fc49cd"
+          },
+          "name": "api-7f88fc49cd",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "6cc06700-dbd5-4470-b2b4-7ebb4c08a523"
+            }
+          ],
+          "uid": "cc2b1203-bc14-4c7f-84ad-4a54eeb697ef"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "api",
+          "namespace": "trial-close",
+          "uid": "6cc06700-dbd5-4470-b2b4-7ebb4c08a523"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      }
+    ],
+    "captured_at": "2026-12-23T01:01:45.172038+00:00",
+    "path": "direct",
+    "target": {
+      "deployment_uid": "6cc06700-dbd5-4470-b2b4-7ebb4c08a523",
+      "replicaset_uid": "92addfb5-e6cd-40f7-8945-a480c27d3543"
+    }
+  },
+  "ownership": {
+    "attribution": "TARGET_REPLICA_SET",
+    "decision": "NEEDS_EVIDENCE",
+    "session_exit_verified": false
+  },
+  "baseline_free": false,
+  "samples": [
+    [
+      1,
+      322,
+      true,
+      false,
+      396,
+      "present"
+    ],
+    [
+      548,
+      692,
+      false,
+      true,
+      761,
+      "terminating"
+    ],
+    [
+      914,
+      1025,
+      false,
+      true,
+      1080,
+      "terminating"
+    ],
+    [
+      1235,
+      1414,
+      false,
+      true,
+      1467,
+      "gone"
+    ]
+  ],
+  "mode": "close",
+  "undo_return_ms": 165,
+  "rollout_status_ms": 551,
+  "complete": true
+}

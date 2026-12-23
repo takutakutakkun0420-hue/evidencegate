@@ -1,0 +1,1261 @@
+{
+  "format": "eg-lab-1",
+  "target": {
+    "service": "checkout-api",
+    "current": "v42",
+    "rollback_to": "v41"
+  },
+  "postgres": "16.2",
+  "previous_manifest": {
+    "revision": "v41",
+    "columns": [
+      "orders.id",
+      "orders.total"
+    ]
+  },
+  "first_new_ms": 1131,
+  "end_ms": 4361,
+  "http": [
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1262
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1264
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1270
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1275
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1274
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1277
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1280
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1283
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1389
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1388
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1393
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1396
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1406
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1400
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1403
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1407
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1513
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1513
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1515
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1520
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1522
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1525
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1528
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1529
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1638
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1641
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1645
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1646
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1671
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1650
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1658
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1656
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1762
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1773
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1771
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1775
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1774
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1788
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1793
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1794
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1887
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1893
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1901
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1913
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1914
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1923
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 1920
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 1924
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2011
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2016
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2024
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2037
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2048
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2042
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2047
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2050
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2142
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2140
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2148
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2159
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2170
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2173
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2172
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2177
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2265
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2269
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2276
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2283
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2295
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2296
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2299
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2299
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2392
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2396
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2399
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2405
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2421
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2425
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2428
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2428
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2515
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2520
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2522
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2526
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2545
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2549
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2553
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2551
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2640
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2643
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2645
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2652
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2667
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2671
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2675
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2676
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2779
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2791
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2791
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2791
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2796
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2818
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2819
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2806
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2934
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2923
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2940
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2940
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2978
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2959
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 2963
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 2966
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3049
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3058
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3086
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3075
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3084
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3096
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3101
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3109
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3175
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3181
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3197
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3207
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3211
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3221
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3228
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3233
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3299
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3303
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3319
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3331
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3333
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3343
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3352
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3355
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3425
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3429
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3444
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3452
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3454
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3464
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3475
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3478
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3549
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3552
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3566
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3573
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3576
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3586
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3597
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3600
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3675
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3678
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3688
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3695
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3698
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3707
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3719
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3725
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3800
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3804
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3810
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3819
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3823
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3829
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3841
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3847
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3923
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3926
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3942
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3947
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3948
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3951
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 3964
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 3969
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4045
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4048
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4065
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4071
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4072
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4076
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4087
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4091
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4170
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4172
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4187
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4194
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4198
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4203
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4212
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4215
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4293
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4296
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4308
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4322
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4325
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4327
+    },
+    {
+      "revision": "v42",
+      "status": 504,
+      "ms": 4337
+    },
+    {
+      "revision": "v41",
+      "status": 504,
+      "ms": 4339
+    }
+  ],
+  "pool_wait_ms": [
+    21,
+    1141,
+    1143,
+    1152,
+    1153,
+    1155,
+    1157,
+    1158,
+    1159,
+    1267,
+    1268,
+    1272,
+    1276,
+    1279,
+    1283,
+    1283,
+    1286,
+    1392,
+    1392,
+    1394,
+    1398,
+    1402,
+    1405,
+    1408,
+    1409,
+    1519,
+    1520,
+    1521,
+    1523,
+    1551,
+    1552,
+    1553,
+    1553,
+    1642,
+    1652,
+    1655,
+    1656,
+    1659,
+    1660,
+    1663,
+    1673,
+    1765,
+    1772,
+    1782,
+    1795,
+    1796,
+    1803,
+    1803,
+    1804,
+    1890,
+    1894,
+    1904,
+    1916,
+    1917,
+    1922,
+    1926,
+    1929,
+    2022,
+    2024,
+    2028,
+    2039,
+    2050,
+    2052,
+    2055,
+    2056,
+    2144,
+    2146,
+    2150,
+    2162,
+    2172,
+    2175,
+    2176,
+    2178,
+    2273,
+    2277,
+    2278,
+    2285,
+    2300,
+    2302,
+    2305,
+    2307,
+    2394,
+    2398,
+    2401,
+    2407,
+    2425,
+    2426,
+    2430,
+    2432,
+    2519,
+    2522,
+    2525,
+    2528,
+    2548,
+    2550,
+    2553,
+    2555,
+    2642,
+    2652,
+    2653,
+    2655,
+    2671,
+    2679,
+    2679,
+    2682,
+    2803,
+    2815,
+    2819,
+    2823,
+    2826,
+    2830,
+    2837,
+    2838,
+    2926,
+    2937,
+    2957,
+    2959,
+    2963,
+    2983,
+    2986,
+    2988,
+    3055,
+    3060,
+    3077,
+    3086,
+    3088,
+    3101,
+    3108,
+    3113,
+    3178,
+    3186,
+    3200,
+    3211,
+    3212,
+    3222,
+    3231,
+    3235,
+    3304,
+    3306,
+    3324,
+    3332,
+    3334,
+    3344,
+    3354,
+    3356,
+    3428,
+    3431,
+    3446,
+    3453,
+    3456,
+    3466,
+    3476,
+    3479,
+    3551,
+    3554,
+    3568,
+    3575,
+    3578,
+    3587,
+    3598,
+    3603,
+    3681,
+    3682,
+    3690,
+    3697,
+    3700,
+    3709,
+    3722,
+    3727,
+    3802,
+    3808,
+    3822,
+    3827,
+    3828,
+    3830,
+    3843,
+    3848,
+    3925,
+    3931,
+    3944,
+    3950,
+    3951,
+    3953,
+    3967,
+    3970,
+    4050,
+    4051,
+    4067,
+    4072,
+    4077,
+    4078,
+    4092,
+    4094,
+    4172,
+    4174,
+    4188,
+    4201,
+    4205,
+    4206,
+    4216,
+    4218
+  ],
+  "activity": [
+    {
+      "pid": 33,
+      "state": "active",
+      "wait_event_type": "Lock",
+      "wait_event": "tuple",
+      "blocking_pids": [
+        34
+      ],
+      "wait_ms": 4327
+    },
+    {
+      "pid": 34,
+      "state": "active",
+      "wait_event_type": "Lock",
+      "wait_event": "transactionid",
+      "blocking_pids": [
+        31
+      ],
+      "wait_ms": 4327
+    }
+  ],
+  "catalog": [
+    {
+      "table_name": "orders",
+      "column_name": "id",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    },
+    {
+      "table_name": "orders",
+      "column_name": "total",
+      "data_type": "integer",
+      "is_nullable": "NO"
+    }
+  ],
+  "baseline_status": 200,
+  "recovery_status": 200
+}

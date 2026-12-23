@@ -1,0 +1,6 @@
+{
+  "service": "checkout-api",
+  "current": "v42",
+  "rollback_to": "v41",
+  "action": "rollback"
+}

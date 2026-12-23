@@ -1,0 +1,3935 @@
+{
+ "format": "pair-1",
+ "target": {
+  "service": "checkout-api",
+  "current": "v42",
+  "rollback_to": "v41"
+ },
+ "previous_manifest": {
+  "revision": "v41",
+  "columns": [
+   "orders.id",
+   "orders.total"
+  ]
+ },
+ "catalog": [
+  {
+   "table_name": "orders",
+   "column_name": "id",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  },
+  {
+   "table_name": "orders",
+   "column_name": "total",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  }
+ ],
+ "deploy_ms": 373,
+ "end_ms": 3794,
+ "baseline": [
+  [
+   2,
+   5,
+   200
+  ],
+  [
+   2,
+   9,
+   200
+  ],
+  [
+   2,
+   13,
+   200
+  ],
+  [
+   2,
+   16,
+   200
+  ],
+  [
+   1,
+   20,
+   200
+  ],
+  [
+   2,
+   24,
+   200
+  ],
+  [
+   2,
+   28,
+   200
+  ],
+  [
+   2,
+   33,
+   200
+  ],
+  [
+   2,
+   37,
+   200
+  ],
+  [
+   1,
+   40,
+   200
+  ],
+  [
+   2,
+   43,
+   200
+  ],
+  [
+   2,
+   46,
+   200
+  ],
+  [
+   2,
+   49,
+   200
+  ],
+  [
+   2,
+   52,
+   200
+  ],
+  [
+   1,
+   55,
+   200
+  ],
+  [
+   2,
+   59,
+   200
+  ],
+  [
+   2,
+   61,
+   200
+  ],
+  [
+   2,
+   64,
+   200
+  ],
+  [
+   2,
+   67,
+   200
+  ],
+  [
+   1,
+   70,
+   200
+  ],
+  [
+   2,
+   74,
+   200
+  ],
+  [
+   2,
+   81,
+   200
+  ],
+  [
+   2,
+   85,
+   200
+  ],
+  [
+   2,
+   89,
+   200
+  ],
+  [
+   1,
+   93,
+   200
+  ],
+  [
+   2,
+   96,
+   200
+  ],
+  [
+   2,
+   99,
+   200
+  ],
+  [
+   2,
+   102,
+   200
+  ],
+  [
+   2,
+   105,
+   200
+  ],
+  [
+   1,
+   108,
+   200
+  ],
+  [
+   2,
+   111,
+   200
+  ],
+  [
+   2,
+   114,
+   200
+  ],
+  [
+   2,
+   117,
+   200
+  ],
+  [
+   2,
+   120,
+   200
+  ],
+  [
+   1,
+   123,
+   200
+  ],
+  [
+   2,
+   127,
+   200
+  ],
+  [
+   2,
+   134,
+   200
+  ],
+  [
+   2,
+   137,
+   200
+  ],
+  [
+   2,
+   140,
+   200
+  ],
+  [
+   1,
+   144,
+   200
+  ],
+  [
+   2,
+   149,
+   200
+  ],
+  [
+   2,
+   152,
+   200
+  ],
+  [
+   2,
+   155,
+   200
+  ],
+  [
+   2,
+   161,
+   200
+  ],
+  [
+   1,
+   163,
+   200
+  ],
+  [
+   2,
+   168,
+   200
+  ],
+  [
+   2,
+   172,
+   200
+  ],
+  [
+   2,
+   175,
+   200
+  ],
+  [
+   2,
+   179,
+   200
+  ],
+  [
+   1,
+   181,
+   200
+  ],
+  [
+   2,
+   184,
+   200
+  ],
+  [
+   2,
+   189,
+   200
+  ],
+  [
+   2,
+   192,
+   200
+  ],
+  [
+   2,
+   195,
+   200
+  ],
+  [
+   1,
+   201,
+   200
+  ],
+  [
+   2,
+   205,
+   200
+  ],
+  [
+   2,
+   208,
+   200
+  ],
+  [
+   2,
+   211,
+   200
+  ],
+  [
+   2,
+   215,
+   200
+  ],
+  [
+   1,
+   219,
+   200
+  ],
+  [
+   2,
+   223,
+   200
+  ],
+  [
+   2,
+   227,
+   200
+  ],
+  [
+   2,
+   230,
+   200
+  ],
+  [
+   2,
+   233,
+   200
+  ],
+  [
+   1,
+   236,
+   200
+  ],
+  [
+   2,
+   243,
+   200
+  ],
+  [
+   2,
+   246,
+   200
+  ],
+  [
+   2,
+   249,
+   200
+  ],
+  [
+   2,
+   253,
+   200
+  ],
+  [
+   1,
+   257,
+   200
+  ],
+  [
+   2,
+   259,
+   200
+  ],
+  [
+   2,
+   263,
+   200
+  ],
+  [
+   2,
+   265,
+   200
+  ],
+  [
+   2,
+   271,
+   200
+  ],
+  [
+   1,
+   274,
+   200
+  ],
+  [
+   2,
+   278,
+   200
+  ],
+  [
+   2,
+   282,
+   200
+  ],
+  [
+   2,
+   285,
+   200
+  ],
+  [
+   2,
+   288,
+   200
+  ],
+  [
+   1,
+   294,
+   200
+  ],
+  [
+   2,
+   298,
+   200
+  ],
+  [
+   2,
+   304,
+   200
+  ],
+  [
+   2,
+   308,
+   200
+  ],
+  [
+   2,
+   311,
+   200
+  ],
+  [
+   1,
+   316,
+   200
+  ],
+  [
+   2,
+   319,
+   200
+  ],
+  [
+   2,
+   324,
+   200
+  ],
+  [
+   2,
+   327,
+   200
+  ],
+  [
+   2,
+   331,
+   200
+  ],
+  [
+   1,
+   335,
+   200
+  ],
+  [
+   2,
+   338,
+   200
+  ],
+  [
+   2,
+   341,
+   200
+  ],
+  [
+   2,
+   346,
+   200
+  ],
+  [
+   2,
+   350,
+   200
+  ],
+  [
+   1,
+   354,
+   200
+  ],
+  [
+   2,
+   357,
+   200
+  ],
+  [
+   2,
+   361,
+   200
+  ],
+  [
+   2,
+   364,
+   200
+  ],
+  [
+   2,
+   367,
+   200
+  ],
+  [
+   1,
+   370,
+   200
+  ]
+ ],
+ "during": [
+  [
+   2,
+   378,
+   200
+  ],
+  [
+   2,
+   380,
+   200
+  ],
+  [
+   2,
+   383,
+   200
+  ],
+  [
+   2,
+   386,
+   200
+  ],
+  [
+   1,
+   539,
+   504
+  ],
+  [
+   2,
+   543,
+   200
+  ],
+  [
+   2,
+   547,
+   200
+  ],
+  [
+   2,
+   550,
+   200
+  ],
+  [
+   2,
+   553,
+   200
+  ],
+  [
+   1,
+   705,
+   504
+  ],
+  [
+   2,
+   709,
+   200
+  ],
+  [
+   2,
+   712,
+   200
+  ],
+  [
+   2,
+   716,
+   200
+  ],
+  [
+   2,
+   719,
+   200
+  ],
+  [
+   1,
+   871,
+   504
+  ],
+  [
+   2,
+   875,
+   200
+  ],
+  [
+   2,
+   878,
+   200
+  ],
+  [
+   2,
+   881,
+   200
+  ],
+  [
+   2,
+   884,
+   200
+  ],
+  [
+   1,
+   1035,
+   504
+  ],
+  [
+   2,
+   1041,
+   200
+  ],
+  [
+   2,
+   1044,
+   200
+  ],
+  [
+   2,
+   1049,
+   200
+  ],
+  [
+   2,
+   1053,
+   200
+  ],
+  [
+   1,
+   1237,
+   504
+  ],
+  [
+   2,
+   1258,
+   200
+  ],
+  [
+   2,
+   1263,
+   200
+  ],
+  [
+   2,
+   1267,
+   200
+  ],
+  [
+   2,
+   1269,
+   200
+  ],
+  [
+   1,
+   1421,
+   504
+  ],
+  [
+   2,
+   1425,
+   200
+  ],
+  [
+   2,
+   1430,
+   200
+  ],
+  [
+   2,
+   1434,
+   200
+  ],
+  [
+   2,
+   1437,
+   200
+  ],
+  [
+   1,
+   1589,
+   504
+  ],
+  [
+   2,
+   1595,
+   200
+  ],
+  [
+   2,
+   1598,
+   200
+  ],
+  [
+   2,
+   1602,
+   200
+  ],
+  [
+   2,
+   1606,
+   200
+  ],
+  [
+   1,
+   1759,
+   504
+  ],
+  [
+   2,
+   1764,
+   200
+  ],
+  [
+   2,
+   1767,
+   200
+  ],
+  [
+   2,
+   1771,
+   200
+  ],
+  [
+   2,
+   1776,
+   200
+  ],
+  [
+   1,
+   1934,
+   504
+  ],
+  [
+   2,
+   1939,
+   200
+  ],
+  [
+   2,
+   1942,
+   200
+  ],
+  [
+   2,
+   1947,
+   200
+  ],
+  [
+   2,
+   1952,
+   200
+  ],
+  [
+   1,
+   2103,
+   504
+  ],
+  [
+   2,
+   2107,
+   200
+  ],
+  [
+   2,
+   2112,
+   200
+  ],
+  [
+   2,
+   2118,
+   200
+  ],
+  [
+   2,
+   2121,
+   200
+  ],
+  [
+   1,
+   2279,
+   504
+  ],
+  [
+   2,
+   2284,
+   200
+  ],
+  [
+   2,
+   2287,
+   200
+  ],
+  [
+   2,
+   2290,
+   200
+  ],
+  [
+   2,
+   2294,
+   200
+  ],
+  [
+   1,
+   2446,
+   504
+  ],
+  [
+   2,
+   2452,
+   200
+  ],
+  [
+   2,
+   2456,
+   200
+  ],
+  [
+   2,
+   2459,
+   200
+  ],
+  [
+   2,
+   2463,
+   200
+  ],
+  [
+   1,
+   2615,
+   504
+  ],
+  [
+   2,
+   2620,
+   200
+  ],
+  [
+   2,
+   2625,
+   200
+  ],
+  [
+   2,
+   2631,
+   200
+  ],
+  [
+   2,
+   2634,
+   200
+  ],
+  [
+   1,
+   2787,
+   504
+  ],
+  [
+   2,
+   2795,
+   200
+  ],
+  [
+   2,
+   2798,
+   200
+  ],
+  [
+   2,
+   2801,
+   200
+  ],
+  [
+   2,
+   2804,
+   200
+  ],
+  [
+   1,
+   2956,
+   504
+  ],
+  [
+   2,
+   2960,
+   200
+  ],
+  [
+   2,
+   2966,
+   200
+  ],
+  [
+   2,
+   2968,
+   200
+  ],
+  [
+   2,
+   2971,
+   200
+  ],
+  [
+   1,
+   3123,
+   504
+  ],
+  [
+   2,
+   3131,
+   200
+  ],
+  [
+   2,
+   3137,
+   200
+  ],
+  [
+   2,
+   3140,
+   200
+  ],
+  [
+   2,
+   3142,
+   200
+  ],
+  [
+   1,
+   3294,
+   504
+  ],
+  [
+   2,
+   3298,
+   200
+  ],
+  [
+   2,
+   3301,
+   200
+  ],
+  [
+   2,
+   3304,
+   200
+  ],
+  [
+   2,
+   3307,
+   200
+  ],
+  [
+   1,
+   3460,
+   504
+  ],
+  [
+   2,
+   3464,
+   200
+  ],
+  [
+   2,
+   3467,
+   200
+  ],
+  [
+   2,
+   3470,
+   200
+  ],
+  [
+   2,
+   3474,
+   200
+  ],
+  [
+   1,
+   3626,
+   504
+  ],
+  [
+   2,
+   3630,
+   200
+  ],
+  [
+   2,
+   3634,
+   200
+  ],
+  [
+   2,
+   3639,
+   200
+  ],
+  [
+   2,
+   3643,
+   200
+  ],
+  [
+   1,
+   3794,
+   504
+  ]
+ ],
+ "pool_events_ms": [],
+ "dependency_ms": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  16,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  0,
+  1,
+  0,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  2,
+  3,
+  1,
+  1,
+  1,
+  2,
+  1,
+  0,
+  1,
+  1,
+  2,
+  2,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  2,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "samples": [
+  {
+   "ms": 377,
+   "rows": [],
+   "workers": 10
+  },
+  {
+   "ms": 458,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 69
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 541,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 151
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 622,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 233
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 66
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 704,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 314
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 148
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 786,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 397
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 64
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 231
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 867,
+   "rows": [
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 478
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 145
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 312
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 951,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 63
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 560
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 227
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 394
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1032,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 145
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 642
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 310
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 476
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1113,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 226
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 724
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 391
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 57
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 557
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1196,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 307
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 805
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 472
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 139
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 639
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1277,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 390
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 887
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 554
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 4
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 221
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 721
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1357,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 471
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 635
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 85
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 302
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 68
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1438,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 552
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 716
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 166
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 383
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 149
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1520,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 633
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 79
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 797
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 247
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 464
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 230
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1601,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 714
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 160
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 878
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 328
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 545
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 311
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1683,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 74
+    },
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 796
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 242
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714
+     ],
+     "wait_ms": 411
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707
+     ],
+     "wait_ms": 627
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 393
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1765,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 155
+    },
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 877
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 323
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714
+     ],
+     "wait_ms": 492
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707
+     ],
+     "wait_ms": 708
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 474
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1851,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 243
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 72
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713
+     ],
+     "wait_ms": 411
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714
+     ],
+     "wait_ms": 579
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 795
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 561
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1934,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 325
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 155
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713
+     ],
+     "wait_ms": 493
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714
+     ],
+     "wait_ms": 662
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 878
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 644
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2015,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710
+     ],
+     "wait_ms": 407
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 236
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 60
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713
+     ],
+     "wait_ms": 575
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 743
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 725
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2097,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710
+     ],
+     "wait_ms": 488
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 318
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 141
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713
+     ],
+     "wait_ms": 656
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 824
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 807
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2178,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3710
+     ],
+     "wait_ms": 569
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3710,
+      3706
+     ],
+     "wait_ms": 399
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 222
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 737
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3710,
+      3706,
+      3708,
+      3709
+     ],
+     "wait_ms": 53
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 888
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2259,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 651
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706
+     ],
+     "wait_ms": 480
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 303
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 69
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709
+     ],
+     "wait_ms": 134
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2340,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 732
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706
+     ],
+     "wait_ms": 561
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 384
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 150
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709
+     ],
+     "wait_ms": 215
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709,
+      3712
+     ],
+     "wait_ms": 42
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2421,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 813
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706
+     ],
+     "wait_ms": 642
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 465
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 231
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709
+     ],
+     "wait_ms": 296
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709,
+      3712
+     ],
+     "wait_ms": 123
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2502,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 894
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706
+     ],
+     "wait_ms": 723
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 546
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 312
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709,
+      3712,
+      3715
+     ],
+     "wait_ms": 36
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709
+     ],
+     "wait_ms": 377
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3706,
+      3708,
+      3709,
+      3712
+     ],
+     "wait_ms": 204
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2583,
+   "rows": [
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 804
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708
+     ],
+     "wait_ms": 628
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 393
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709,
+      3712,
+      3715
+     ],
+     "wait_ms": 117
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709
+     ],
+     "wait_ms": 458
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709,
+      3712
+     ],
+     "wait_ms": 285
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2664,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709,
+      3712,
+      3715,
+      3711
+     ],
+     "wait_ms": 26
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 885
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708
+     ],
+     "wait_ms": 709
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 474
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709,
+      3712,
+      3715
+     ],
+     "wait_ms": 198
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709
+     ],
+     "wait_ms": 539
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3708,
+      3709,
+      3712
+     ],
+     "wait_ms": 366
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2745,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712,
+      3715,
+      3711
+     ],
+     "wait_ms": 107
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 790
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 555
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712,
+      3715
+     ],
+     "wait_ms": 279
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709
+     ],
+     "wait_ms": 620
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712
+     ],
+     "wait_ms": 447
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2826,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712,
+      3715,
+      3711
+     ],
+     "wait_ms": 188
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 870
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 636
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712,
+      3715
+     ],
+     "wait_ms": 360
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709
+     ],
+     "wait_ms": 701
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 19
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3709,
+      3712
+     ],
+     "wait_ms": 528
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2907,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715,
+      3711
+     ],
+     "wait_ms": 269
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 717
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715
+     ],
+     "wait_ms": 441
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 782
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 100
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712
+     ],
+     "wait_ms": 609
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2988,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715,
+      3711
+     ],
+     "wait_ms": 349
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 797
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715
+     ],
+     "wait_ms": 522
+    },
+    {
+     "pid": 3712,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 863
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 14
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 181
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3712
+     ],
+     "wait_ms": 689
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3069,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711
+     ],
+     "wait_ms": 431
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 879
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715
+     ],
+     "wait_ms": 603
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 95
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710,
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 262
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3710
+     ],
+     "wait_ms": 771
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3150,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 512
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 4
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 684
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 176
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 343
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 59
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3234,
+   "rows": [
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 595
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 87
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 767
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 259
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 426
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 142
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3315,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 3
+    },
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711
+     ],
+     "wait_ms": 677
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 170
+    },
+    {
+     "pid": 3711,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 849
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707,
+      3714
+     ],
+     "wait_ms": 341
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3711,
+      3707
+     ],
+     "wait_ms": 508
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 225
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3398,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 86
+    },
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 760
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 252
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714
+     ],
+     "wait_ms": 424
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707
+     ],
+     "wait_ms": 591
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 307
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3479,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 167
+    },
+    {
+     "pid": 3707,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 841
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 0
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714,
+      3713
+     ],
+     "wait_ms": 334
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707,
+      3714
+     ],
+     "wait_ms": 505
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3707
+     ],
+     "wait_ms": 672
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 388
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3560,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 248
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 81
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713
+     ],
+     "wait_ms": 414
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714
+     ],
+     "wait_ms": 586
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 753
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 469
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3642,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710
+     ],
+     "wait_ms": 330
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 162
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714,
+      3713
+     ],
+     "wait_ms": 496
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3714
+     ],
+     "wait_ms": 668
+    },
+    {
+     "pid": 3714,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 835
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 551
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3723,
+   "rows": [
+    {
+     "pid": 3706,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710
+     ],
+     "wait_ms": 411
+    },
+    {
+     "pid": 3708,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706
+     ],
+     "wait_ms": 244
+    },
+    {
+     "pid": 3709,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713,
+      3710,
+      3706,
+      3708
+     ],
+     "wait_ms": 78
+    },
+    {
+     "pid": 3710,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715,
+      3713
+     ],
+     "wait_ms": 577
+    },
+    {
+     "pid": 3713,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      3715
+     ],
+     "wait_ms": 749
+    },
+    {
+     "pid": 3715,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      3704
+     ],
+     "wait_ms": 632
+    }
+   ],
+   "workers": 10
+  }
+ ]
+}

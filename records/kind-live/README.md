@@ -1,0 +1,9 @@
+# Capture provenance
+
+One completed Apple Silicon run on 2026-12-23. The four JSON documents were reconstructed from the operator's pasted terminal output, including the complete sample sequences. Their lengths match the directory listing (close 5147, ignore 12950, job 7054, version 767 bytes). The later Mac summary reported Byte-identical. Recomputing trial 1 from these four files matches the summary, including its SHA-256 values. The original follow-up files are under trial-2/ and trial-3/. All twelve file digests and derived values are checked against records/summary.json. The follow-up ZIP contained a byte-identical summary. Its log is excluded.
+
+Python 3.12.16, Docker Compose v5.0.1, kind v0.33.0, node v1.37.0, kubectl v1.35.0. The client warned of unsupported version skew. The cluster used the postgres:16 tag. Exact server patch and image digest were not captured. The separate Compose process test reported PostgreSQL 15.20 and counts [0,20,0,0] and [0,20,20,0]. No raw Compose logs are distributed.
+
+The first cluster run failed on a mutable Python dictionary shared by pod labels and the immutable selector. The completed run copied template labels before adding build=next. Its operator-reported harness digest prefix was ad5be90a44b1. Both temporary clusters were removed according to the terminal log. The new launcher checks Python and daemon availability before building. That launcher change was made after the recorded run.
+
+Sample positions in order are SQL call start, SQL return, matching backend present, row obtainable, Pod list return, outgoing API Pod state. Times are monotonic client milliseconds from before undo submission. The backend test uses PID and application name. The two queries are sequential. Cleanup starts a separate intervention and has no timestamp for the final probe. See field/kind_lab.py and checks/test_live.py.

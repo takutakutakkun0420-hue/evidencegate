@@ -1,0 +1,15 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: lab/Dockerfile
+    network_mode: none
+    shm_size: 128mb
+  observe:
+    profiles: ["process"]
+    build:
+      context: .
+      dockerfile: lab/Dockerfile
+    network_mode: none
+    shm_size: 128mb
+    entrypoint: ["python", "-B", "/lab/observe.py", "/tmp/pair"]

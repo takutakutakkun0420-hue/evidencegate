@@ -1,0 +1,7 @@
+{
+  "file": "field/kind_lab.py",
+  "day_jst": "2026-12-23",
+  "source": "Review and Live manifests. Operator reported digest prefixes only.",
+  "before": "2f475f0912208e0373885a22b3c180fb3bfd2b291101cc4adcc6f1bf4eefcb0b",
+  "after": "ad5be90a44b1921eff5b602048e28635fb3686ea8629403ffc023bd4a33906ac"
+}

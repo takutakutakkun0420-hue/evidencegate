@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EvidenceGate | When does the lock clear?</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f6f0;color:#123439;font:16px/1.55 system-ui;margin:auto;max-width:990px;padding:24px}header,footer,.tabs,.line{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}header,footer,small,label{font:600 12px/1.6 monospace;letter-spacing:.06em}header{border-bottom:1px solid #cad5d2;padding-bottom:14px}header b{font-size:16px}h1{font-size:clamp(37px,6vw,65px);line-height:1.02;letter-spacing:-.055em;margin:40px 0 16px;max-width:820px}p{max-width:78ch;color:#456268}section{background:#103438;color:white;padding:24px;border-radius:18px;margin:26px 0}h2{margin:26px 0 6px;letter-spacing:-.032em}button,select{border:1px solid #789593;border-radius:7px;background:transparent;padding:9px;color:inherit;cursor:pointer;font:inherit}button[aria-pressed=true]{background:#93f2cf;color:#123439}select{background:#103438}button:focus-visible,select:focus-visible{outline:3px solid #ffc99d}section p{color:#cbe0dd}.line{margin:18px 0 6px;font-size:14px}.track{height:11px;background:#355358;border-radius:6px;overflow:hidden}.bar{height:100%;background:#f7b67f}.session{background:#8aecd3}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #cad5d2;padding:12px 5px}th:first-child{text-align:left}aside{background:#e2ebe6;padding:18px;border-radius:12px}footer{padding:28px 0}strong{color:#016b59}#note{min-height:46px} @media(max-width:560px){body{padding:15px}section{padding:16px}table,.tabs{font-size:13px}.tabs{align-items:stretch;flex-direction:column}.line{font-size:13px}}
+</style>
+<header><b>EvidenceGate</b><span>FIELD NOTES / 01 &nbsp; POSTGRESQL 16.2</span></header>
+<h1>Can a lock disappear while the connection stays open?</h1>
+<p>Yes. In all three transaction-only trials, another client acquired the row while the original backend remained connected through the observation window.</p>
+<section><div class="tabs"><label>PROCESS BEHAVIOR<br><select id="mode" aria-label="Process behavior"><option>Graceful exit</option><option>Ignored signal</option><option>Independent job</option><option selected>Transaction rollback only</option></select></label><div><button>Run 1</button> <button>Run 2</button> <button>Run 3</button></div></div>
+<div aria-live="polite"><div class="line">Row unavailable until first successful probe<b id="a"></b></div><div class="track"><div id="lock" class="bar"></div></div>
+<div class="line">Backend tracked until first absence<b id="b"></b></div><div class="track"><div id="db" class="bar session"></div></div>
+<div class="line"><small>0 ms</small><small id="end"></small></div><p id="note"></p></div>
+<small>OBSERVATIONS / EACH BAR ENDS AT DETECTION OR THE LAST SAMPLE</small></section>
+<h2>Four behaviors, twelve runs</h2>
+<table><thead><tr><th>Local process</th><th>Row available</th><th>Backend absent</th></tr></thead><tbody>@@TABLE@@</tbody></table>
+<p>Median first observations from three trials per condition. Each trial began with a confirmed blocked row. The independent worker received no signal. The ignored-signal worker was forcibly stopped after a three-second lab timer.</p>
+<aside><b>What the clock measures</b><br>We checked backend presence, then attempted a row lock with NOWAIT, sleeping 20 ms between samples. Both observations use the end of that sample. They are sequential, not atomic. “Not seen” means the event was unobserved before cleanup.</aside>
+<h2>Why this matters for an AI reviewer</h2>
+<p>A workload owner, a live session and a blocked row are three distinct observations. Ask which of them supports the proposed action. A connection can stay open after the transaction ends.</p>
+<p>In a separate v0.6 pilot, Qwen selected the schema-stop option <strong>@@X@@ times without requesting the schema</strong>. SmolLM2 recommended rollback immediately in <strong>@@R@@ of 15 trials</strong>. These were constrained choices on five known cases. They cannot establish the model's rationale or predict commercial model behavior.</p>
+<footer>LOCAL PROCESSES / NO LIVE KUBERNETES OR HTTP TIMING <code>python3 -B replay.py</code></footer>
+<script>
+const runs=@@DATA@@,get=id=>document.getElementById(id),buttons=[...document.querySelectorAll('button')];let n=0;
+function draw(){const i=get('mode').selectedIndex,[a,b,t,k]=runs[i][n];buttons.forEach((el,j)=>el.setAttribute('aria-pressed',j===n));
+for(const [id,bar,v] of [['a','lock',a],['b','db',b]]){get(id).textContent=v===null?'Not seen':v.toFixed(1)+' ms';get(bar).style.width=100*(v??t)/t+'%'}
+get('end').textContent=t.toFixed(1)+' ms / end of run';get('note').textContent=['The worker rolled back and exited.','The worker ignored termination. Forced stop requested at '+k+' ms.','The worker kept the lock throughout observation.','The transaction ended. The backend stayed connected.'][i]}
+buttons.forEach((el,j)=>el.onclick=()=>{n=j;draw()});get('mode').onchange=draw;draw()
+</script></html>

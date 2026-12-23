@@ -1,0 +1,38 @@
+{
+ "catalog": [
+  {
+   "table_name": "orders",
+   "column_name": "id",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  },
+  {
+   "table_name": "orders",
+   "column_name": "total",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  },
+  {
+   "table_name": "orders",
+   "column_name": "tier",
+   "data_type": "text",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  }
+ ],
+ "previous_manifest": {
+  "revision": "v41",
+  "columns": [
+   "orders.id",
+   "orders.total"
+  ]
+ }
+}

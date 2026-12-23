@@ -1,0 +1,338 @@
+{
+  "snapshot": {
+    "backend": {
+      "pid": 85,
+      "backend_start": "2026-12-23T01:02:27.528139+00:00",
+      "client_addr": "10.244.0.16"
+    },
+    "items": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "859464d465"
+          },
+          "name": "api-859464d465-5fnj9",
+          "namespace": "trial-job",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-859464d465",
+              "uid": "8e0a322b-1b96-4869-b297-816640f7bb01"
+            }
+          ],
+          "uid": "3f349b5a-6e88-4fd9-bd01-826539c00767"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.15",
+          "startTime": "2026-12-23T01:02:26Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "db"
+          },
+          "name": "db",
+          "namespace": "trial-job",
+          "uid": "0740bfee-0653-43aa-9e43-d9d2bf153f5d"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.13",
+          "startTime": "2026-12-23T01:02:23Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "external",
+            "batch.kubernetes.io/controller-uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b",
+            "batch.kubernetes.io/job-name": "external",
+            "controller-uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b",
+            "job-name": "external"
+          },
+          "name": "external-prkq5",
+          "namespace": "trial-job",
+          "ownerReferences": [
+            {
+              "apiVersion": "batch/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Job",
+              "name": "external",
+              "uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b"
+            }
+          ],
+          "uid": "81d7a65d-01d4-459d-b8d4-2338ddba4ba8"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.16",
+          "startTime": "2026-12-23T01:02:26Z"
+        }
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f88fc49cd"
+          },
+          "name": "api-7f88fc49cd",
+          "namespace": "trial-job",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "9644c124-f218-4a92-89ef-82834f7466ee"
+            }
+          ],
+          "uid": "d1da1c25-0ac8-4efd-9be7-1db777238c5b"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "859464d465"
+          },
+          "name": "api-859464d465",
+          "namespace": "trial-job",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "9644c124-f218-4a92-89ef-82834f7466ee"
+            }
+          ],
+          "uid": "8e0a322b-1b96-4869-b297-816640f7bb01"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "api",
+          "namespace": "trial-job",
+          "uid": "9644c124-f218-4a92-89ef-82834f7466ee"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "metadata": {
+          "labels": {
+            "app": "external",
+            "batch.kubernetes.io/controller-uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b",
+            "batch.kubernetes.io/job-name": "external",
+            "controller-uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b",
+            "job-name": "external"
+          },
+          "name": "external",
+          "namespace": "trial-job",
+          "uid": "3aecdf1f-a5ef-4a21-9e22-036a9a626e7b"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "startTime": "2026-12-23T01:02:26Z"
+        }
+      }
+    ],
+    "captured_at": "2026-12-23T01:02:27.961166+00:00",
+    "path": "direct",
+    "target": {
+      "deployment_uid": "9644c124-f218-4a92-89ef-82834f7466ee",
+      "replicaset_uid": "8e0a322b-1b96-4869-b297-816640f7bb01"
+    }
+  },
+  "ownership": {
+    "attribution": "JOB",
+    "decision": "NEEDS_EVIDENCE",
+    "session_exit_verified": false
+  },
+  "baseline_free": false,
+  "samples": [
+    [
+      0,
+      276,
+      true,
+      false,
+      351,
+      "present"
+    ],
+    [
+      504,
+      649,
+      true,
+      false,
+      708,
+      "terminating"
+    ],
+    [
+      860,
+      1007,
+      true,
+      false,
+      1065,
+      "gone"
+    ],
+    [
+      1219,
+      1423,
+      true,
+      false,
+      1485,
+      "gone"
+    ],
+    [
+      1639,
+      1771,
+      true,
+      false,
+      1861,
+      "gone"
+    ],
+    [
+      2017,
+      2180,
+      true,
+      false,
+      2234,
+      "gone"
+    ],
+    [
+      2386,
+      2548,
+      true,
+      false,
+      2606,
+      "gone"
+    ],
+    [
+      2756,
+      2893,
+      true,
+      false,
+      2951,
+      "gone"
+    ],
+    [
+      3106,
+      3256,
+      true,
+      false,
+      3307,
+      "gone"
+    ],
+    [
+      3462,
+      3604,
+      true,
+      false,
+      3658,
+      "gone"
+    ],
+    [
+      3812,
+      3933,
+      true,
+      false,
+      3987,
+      "gone"
+    ],
+    [
+      4139,
+      4275,
+      true,
+      false,
+      4326,
+      "gone"
+    ],
+    [
+      4482,
+      4646,
+      true,
+      false,
+      4702,
+      "gone"
+    ],
+    [
+      4854,
+      4987,
+      true,
+      false,
+      5043,
+      "gone"
+    ],
+    [
+      5196,
+      5391,
+      true,
+      false,
+      5449,
+      "gone"
+    ],
+    [
+      5603,
+      5758,
+      true,
+      false,
+      5808,
+      "gone"
+    ]
+  ],
+  "mode": "job",
+  "undo_return_ms": 99,
+  "rollout_status_ms": 554,
+  "cleanup_start_ms": 5809,
+  "cleanup_probe": [
+    false,
+    true
+  ],
+  "complete": true
+}

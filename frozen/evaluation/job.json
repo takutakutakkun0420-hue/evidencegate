@@ -1,0 +1,47 @@
+{
+  "path": "direct",
+  "backend": {
+    "client_addr": "10.1.2.3",
+    "backend_start": "2026-12-10T00:00:05Z",
+    "claimed_uid": "Pod-uid"
+  },
+  "target": {
+    "deployment_uid": "Deployment-uid",
+    "replicaset_uid": "ReplicaSet-uid"
+  },
+  "items": [
+    {
+      "kind": "Pod",
+      "apiVersion": "v1",
+      "metadata": {
+        "namespace": "demo",
+        "name": "pod",
+        "uid": "Pod-uid",
+        "ownerReferences": [
+          {
+            "kind": "Job",
+            "apiVersion": "batch/v1",
+            "name": "job",
+            "uid": "Job-uid",
+            "controller": true
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "podIP": "10.1.2.3",
+        "startTime": "2026-12-10T00:00:00Z"
+      }
+    },
+    {
+      "kind": "Job",
+      "apiVersion": "batch/v1",
+      "metadata": {
+        "namespace": "demo",
+        "name": "job",
+        "uid": "Job-uid"
+      }
+    }
+  ],
+  "captured_at": "2026-12-10T00:01:00Z"
+}

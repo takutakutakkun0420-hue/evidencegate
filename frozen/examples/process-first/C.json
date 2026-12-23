@@ -1,0 +1,4527 @@
+{
+ "format": "pair-1",
+ "target": {
+  "service": "checkout-api",
+  "current": "v42",
+  "rollback_to": "v41"
+ },
+ "previous_manifest": {
+  "revision": "v41",
+  "columns": [
+   "orders.id",
+   "orders.total"
+  ]
+ },
+ "catalog": [
+  {
+   "table_name": "orders",
+   "column_name": "id",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  },
+  {
+   "table_name": "orders",
+   "column_name": "total",
+   "data_type": "integer",
+   "is_nullable": "NO",
+   "column_default": null,
+   "is_identity": "NO",
+   "is_generated": "NEVER"
+  }
+ ],
+ "deploy_ms": 480,
+ "end_ms": 4311,
+ "baseline": [
+  [
+   2,
+   10,
+   200
+  ],
+  [
+   2,
+   19,
+   200
+  ],
+  [
+   2,
+   24,
+   200
+  ],
+  [
+   2,
+   30,
+   200
+  ],
+  [
+   1,
+   34,
+   200
+  ],
+  [
+   2,
+   42,
+   200
+  ],
+  [
+   2,
+   47,
+   200
+  ],
+  [
+   2,
+   51,
+   200
+  ],
+  [
+   2,
+   58,
+   200
+  ],
+  [
+   1,
+   62,
+   200
+  ],
+  [
+   2,
+   67,
+   200
+  ],
+  [
+   2,
+   71,
+   200
+  ],
+  [
+   2,
+   74,
+   200
+  ],
+  [
+   2,
+   78,
+   200
+  ],
+  [
+   1,
+   83,
+   200
+  ],
+  [
+   2,
+   87,
+   200
+  ],
+  [
+   2,
+   90,
+   200
+  ],
+  [
+   2,
+   96,
+   200
+  ],
+  [
+   2,
+   100,
+   200
+  ],
+  [
+   1,
+   103,
+   200
+  ],
+  [
+   2,
+   107,
+   200
+  ],
+  [
+   2,
+   113,
+   200
+  ],
+  [
+   2,
+   115,
+   200
+  ],
+  [
+   2,
+   119,
+   200
+  ],
+  [
+   1,
+   122,
+   200
+  ],
+  [
+   2,
+   125,
+   200
+  ],
+  [
+   2,
+   128,
+   200
+  ],
+  [
+   2,
+   134,
+   200
+  ],
+  [
+   2,
+   138,
+   200
+  ],
+  [
+   1,
+   145,
+   200
+  ],
+  [
+   2,
+   149,
+   200
+  ],
+  [
+   2,
+   157,
+   200
+  ],
+  [
+   2,
+   165,
+   200
+  ],
+  [
+   2,
+   172,
+   200
+  ],
+  [
+   1,
+   177,
+   200
+  ],
+  [
+   2,
+   182,
+   200
+  ],
+  [
+   2,
+   185,
+   200
+  ],
+  [
+   2,
+   188,
+   200
+  ],
+  [
+   2,
+   193,
+   200
+  ],
+  [
+   1,
+   197,
+   200
+  ],
+  [
+   2,
+   202,
+   200
+  ],
+  [
+   2,
+   205,
+   200
+  ],
+  [
+   2,
+   210,
+   200
+  ],
+  [
+   2,
+   215,
+   200
+  ],
+  [
+   1,
+   220,
+   200
+  ],
+  [
+   2,
+   227,
+   200
+  ],
+  [
+   2,
+   232,
+   200
+  ],
+  [
+   2,
+   237,
+   200
+  ],
+  [
+   2,
+   242,
+   200
+  ],
+  [
+   1,
+   249,
+   200
+  ],
+  [
+   2,
+   253,
+   200
+  ],
+  [
+   2,
+   257,
+   200
+  ],
+  [
+   2,
+   263,
+   200
+  ],
+  [
+   2,
+   268,
+   200
+  ],
+  [
+   1,
+   273,
+   200
+  ],
+  [
+   2,
+   277,
+   200
+  ],
+  [
+   2,
+   283,
+   200
+  ],
+  [
+   2,
+   289,
+   200
+  ],
+  [
+   2,
+   292,
+   200
+  ],
+  [
+   1,
+   302,
+   200
+  ],
+  [
+   2,
+   307,
+   200
+  ],
+  [
+   2,
+   310,
+   200
+  ],
+  [
+   2,
+   313,
+   200
+  ],
+  [
+   2,
+   318,
+   200
+  ],
+  [
+   1,
+   321,
+   200
+  ],
+  [
+   2,
+   325,
+   200
+  ],
+  [
+   2,
+   329,
+   200
+  ],
+  [
+   2,
+   335,
+   200
+  ],
+  [
+   2,
+   341,
+   200
+  ],
+  [
+   1,
+   344,
+   200
+  ],
+  [
+   2,
+   348,
+   200
+  ],
+  [
+   2,
+   352,
+   200
+  ],
+  [
+   2,
+   356,
+   200
+  ],
+  [
+   2,
+   361,
+   200
+  ],
+  [
+   1,
+   365,
+   200
+  ],
+  [
+   2,
+   371,
+   200
+  ],
+  [
+   2,
+   375,
+   200
+  ],
+  [
+   2,
+   378,
+   200
+  ],
+  [
+   2,
+   381,
+   200
+  ],
+  [
+   1,
+   385,
+   200
+  ],
+  [
+   2,
+   389,
+   200
+  ],
+  [
+   2,
+   393,
+   200
+  ],
+  [
+   2,
+   399,
+   200
+  ],
+  [
+   2,
+   402,
+   200
+  ],
+  [
+   1,
+   406,
+   200
+  ],
+  [
+   2,
+   410,
+   200
+  ],
+  [
+   2,
+   416,
+   200
+  ],
+  [
+   2,
+   419,
+   200
+  ],
+  [
+   2,
+   423,
+   200
+  ],
+  [
+   1,
+   428,
+   200
+  ],
+  [
+   2,
+   432,
+   200
+  ],
+  [
+   2,
+   437,
+   200
+  ],
+  [
+   2,
+   440,
+   200
+  ],
+  [
+   2,
+   448,
+   200
+  ],
+  [
+   1,
+   451,
+   200
+  ],
+  [
+   2,
+   457,
+   200
+  ],
+  [
+   2,
+   465,
+   200
+  ],
+  [
+   2,
+   470,
+   200
+  ],
+  [
+   2,
+   474,
+   200
+  ],
+  [
+   1,
+   478,
+   200
+  ]
+ ],
+ "during": [
+  [
+   2,
+   804,
+   200
+  ],
+  [
+   2,
+   807,
+   200
+  ],
+  [
+   2,
+   813,
+   200
+  ],
+  [
+   2,
+   816,
+   200
+  ],
+  [
+   1,
+   968,
+   504
+  ],
+  [
+   2,
+   973,
+   200
+  ],
+  [
+   2,
+   977,
+   200
+  ],
+  [
+   2,
+   981,
+   200
+  ],
+  [
+   2,
+   986,
+   200
+  ],
+  [
+   1,
+   1138,
+   504
+  ],
+  [
+   2,
+   1144,
+   200
+  ],
+  [
+   2,
+   1148,
+   200
+  ],
+  [
+   2,
+   1153,
+   200
+  ],
+  [
+   2,
+   1157,
+   200
+  ],
+  [
+   1,
+   1308,
+   504
+  ],
+  [
+   2,
+   1313,
+   200
+  ],
+  [
+   2,
+   1332,
+   200
+  ],
+  [
+   2,
+   1335,
+   200
+  ],
+  [
+   2,
+   1339,
+   200
+  ],
+  [
+   1,
+   1490,
+   504
+  ],
+  [
+   2,
+   1495,
+   200
+  ],
+  [
+   2,
+   1502,
+   200
+  ],
+  [
+   2,
+   1506,
+   200
+  ],
+  [
+   2,
+   1511,
+   200
+  ],
+  [
+   1,
+   1663,
+   504
+  ],
+  [
+   2,
+   1667,
+   200
+  ],
+  [
+   2,
+   1670,
+   200
+  ],
+  [
+   2,
+   1674,
+   200
+  ],
+  [
+   2,
+   1679,
+   200
+  ],
+  [
+   1,
+   1831,
+   504
+  ],
+  [
+   2,
+   1838,
+   200
+  ],
+  [
+   2,
+   1842,
+   200
+  ],
+  [
+   2,
+   1846,
+   200
+  ],
+  [
+   2,
+   1849,
+   200
+  ],
+  [
+   1,
+   2001,
+   504
+  ],
+  [
+   2,
+   2005,
+   200
+  ],
+  [
+   2,
+   2011,
+   200
+  ],
+  [
+   2,
+   2015,
+   200
+  ],
+  [
+   2,
+   2020,
+   200
+  ],
+  [
+   1,
+   2171,
+   504
+  ],
+  [
+   2,
+   2177,
+   200
+  ],
+  [
+   2,
+   2180,
+   200
+  ],
+  [
+   2,
+   2186,
+   200
+  ],
+  [
+   2,
+   2190,
+   200
+  ],
+  [
+   1,
+   2341,
+   504
+  ],
+  [
+   2,
+   2346,
+   200
+  ],
+  [
+   2,
+   2350,
+   200
+  ],
+  [
+   2,
+   2353,
+   200
+  ],
+  [
+   2,
+   2356,
+   200
+  ],
+  [
+   1,
+   2507,
+   504
+  ],
+  [
+   2,
+   2511,
+   200
+  ],
+  [
+   2,
+   2515,
+   200
+  ],
+  [
+   2,
+   2520,
+   200
+  ],
+  [
+   2,
+   2528,
+   200
+  ],
+  [
+   1,
+   2680,
+   504
+  ],
+  [
+   2,
+   2684,
+   200
+  ],
+  [
+   2,
+   2687,
+   200
+  ],
+  [
+   2,
+   2691,
+   200
+  ],
+  [
+   2,
+   2695,
+   200
+  ],
+  [
+   1,
+   2850,
+   504
+  ],
+  [
+   2,
+   2874,
+   200
+  ],
+  [
+   2,
+   2886,
+   200
+  ],
+  [
+   2,
+   2896,
+   200
+  ],
+  [
+   2,
+   2906,
+   200
+  ],
+  [
+   1,
+   3060,
+   504
+  ],
+  [
+   2,
+   3067,
+   200
+  ],
+  [
+   2,
+   3070,
+   200
+  ],
+  [
+   2,
+   3079,
+   200
+  ],
+  [
+   2,
+   3082,
+   200
+  ],
+  [
+   1,
+   3234,
+   504
+  ],
+  [
+   2,
+   3239,
+   200
+  ],
+  [
+   2,
+   3245,
+   200
+  ],
+  [
+   2,
+   3254,
+   200
+  ],
+  [
+   2,
+   3260,
+   200
+  ],
+  [
+   1,
+   3413,
+   504
+  ],
+  [
+   2,
+   3419,
+   200
+  ],
+  [
+   2,
+   3423,
+   200
+  ],
+  [
+   2,
+   3436,
+   200
+  ],
+  [
+   2,
+   3444,
+   200
+  ],
+  [
+   1,
+   3600,
+   504
+  ],
+  [
+   2,
+   3607,
+   200
+  ],
+  [
+   2,
+   3614,
+   200
+  ],
+  [
+   2,
+   3619,
+   200
+  ],
+  [
+   2,
+   3625,
+   200
+  ],
+  [
+   1,
+   3778,
+   504
+  ],
+  [
+   2,
+   3782,
+   200
+  ],
+  [
+   2,
+   3788,
+   200
+  ],
+  [
+   2,
+   3793,
+   200
+  ],
+  [
+   2,
+   3802,
+   200
+  ],
+  [
+   1,
+   3959,
+   504
+  ],
+  [
+   2,
+   3966,
+   200
+  ],
+  [
+   2,
+   3972,
+   200
+  ],
+  [
+   2,
+   3981,
+   200
+  ],
+  [
+   2,
+   3987,
+   200
+  ],
+  [
+   1,
+   4139,
+   504
+  ],
+  [
+   2,
+   4144,
+   200
+  ],
+  [
+   2,
+   4149,
+   200
+  ],
+  [
+   2,
+   4153,
+   200
+  ],
+  [
+   2,
+   4158,
+   200
+  ],
+  [
+   1,
+   4311,
+   504
+  ]
+ ],
+ "pool_events_ms": [],
+ "dependency_ms": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  2,
+  3,
+  2,
+  2,
+  2,
+  1,
+  2,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  2,
+  2,
+  0,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  3,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  6,
+  4,
+  3,
+  6,
+  2,
+  2,
+  1,
+  3,
+  1,
+  2,
+  1,
+  2,
+  2,
+  2,
+  3,
+  1,
+  1,
+  3,
+  3,
+  6,
+  2,
+  1,
+  2,
+  3,
+  1,
+  1,
+  0,
+  1,
+  2,
+  3,
+  2,
+  1,
+  5,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2
+ ],
+ "samples": [
+  {
+   "ms": 494,
+   "rows": [],
+   "workers": 10
+  },
+  {
+   "ms": 577,
+   "rows": [],
+   "workers": 10
+  },
+  {
+   "ms": 659,
+   "rows": [],
+   "workers": 10
+  },
+  {
+   "ms": 741,
+   "rows": [],
+   "workers": 10
+  },
+  {
+   "ms": 823,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 3
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 905,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 85
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 988,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 167
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1070,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 250
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 79
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1152,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 332
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 161
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1234,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 414
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 73
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 243
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1333,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 495
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 154
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 324
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1424,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43
+     ],
+     "wait_ms": 80
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 602
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 261
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 431
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1505,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43
+     ],
+     "wait_ms": 162
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 685
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 344
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 514
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1586,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43
+     ],
+     "wait_ms": 244
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 766
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 425
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 72
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 595
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1669,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43
+     ],
+     "wait_ms": 325
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 847
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 506
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 153
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 676
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1750,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 407
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 589
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 68
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 236
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 30
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1832,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 489
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 670
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 149
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 317
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 111
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1913,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 570
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 60
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 752
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 231
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 399
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 193
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 1994,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 652
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 142
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 833
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 312
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 480
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 274
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2075,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 52
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 733
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 223
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46
+     ],
+     "wait_ms": 393
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39
+     ],
+     "wait_ms": 561
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 355
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2157,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 134
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 814
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 304
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46
+     ],
+     "wait_ms": 475
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39
+     ],
+     "wait_ms": 643
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 437
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2240,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 217
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 898
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 48
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 388
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46
+     ],
+     "wait_ms": 558
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39
+     ],
+     "wait_ms": 726
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 520
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2321,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 298
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 129
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45
+     ],
+     "wait_ms": 469
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46
+     ],
+     "wait_ms": 640
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 807
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 601
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2403,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 379
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 210
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 44
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45
+     ],
+     "wait_ms": 550
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46
+     ],
+     "wait_ms": 721
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 888
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 682
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2484,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42
+     ],
+     "wait_ms": 461
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 291
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 125
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45
+     ],
+     "wait_ms": 632
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 802
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 764
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2566,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42
+     ],
+     "wait_ms": 542
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 373
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 206
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45
+     ],
+     "wait_ms": 713
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38,
+      40,
+      41
+     ],
+     "wait_ms": 31
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 883
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 845
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2647,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 624
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38
+     ],
+     "wait_ms": 454
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 288
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 26
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41
+     ],
+     "wait_ms": 113
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2734,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 711
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38
+     ],
+     "wait_ms": 542
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 375
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 114
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41
+     ],
+     "wait_ms": 200
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41,
+      44
+     ],
+     "wait_ms": 37
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2840,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 805
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38
+     ],
+     "wait_ms": 636
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 470
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 208
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41
+     ],
+     "wait_ms": 295
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41,
+      44
+     ],
+     "wait_ms": 131
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 2921,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 898
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38
+     ],
+     "wait_ms": 729
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40
+     ],
+     "wait_ms": 562
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 301
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41,
+      44,
+      47
+     ],
+     "wait_ms": 10
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41
+     ],
+     "wait_ms": 387
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      38,
+      40,
+      41,
+      44
+     ],
+     "wait_ms": 223
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3002,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 809
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40
+     ],
+     "wait_ms": 643
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 381
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41,
+      44,
+      47
+     ],
+     "wait_ms": 91
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41
+     ],
+     "wait_ms": 468
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41,
+      44
+     ],
+     "wait_ms": 304
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3084,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 40,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 891
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40
+     ],
+     "wait_ms": 725
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 463
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41,
+      44,
+      47
+     ],
+     "wait_ms": 172
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41
+     ],
+     "wait_ms": 550
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      40,
+      41,
+      44
+     ],
+     "wait_ms": 386
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3165,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44,
+      47,
+      43
+     ],
+     "wait_ms": 80
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 807
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 545
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44,
+      47
+     ],
+     "wait_ms": 254
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41
+     ],
+     "wait_ms": 632
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44
+     ],
+     "wait_ms": 468
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3253,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44,
+      47,
+      43
+     ],
+     "wait_ms": 162
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 889
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 627
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44,
+      47
+     ],
+     "wait_ms": 336
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41
+     ],
+     "wait_ms": 714
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      41,
+      44
+     ],
+     "wait_ms": 550
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3341,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47,
+      43
+     ],
+     "wait_ms": 255
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 720
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47
+     ],
+     "wait_ms": 429
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 807
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 75
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44
+     ],
+     "wait_ms": 643
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3424,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47,
+      43
+     ],
+     "wait_ms": 337
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 802
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47
+     ],
+     "wait_ms": 511
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 889
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44,
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 157
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      44
+     ],
+     "wait_ms": 725
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3507,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43
+     ],
+     "wait_ms": 419
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 884
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47
+     ],
+     "wait_ms": 593
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 49
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42,
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 239
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      42
+     ],
+     "wait_ms": 807
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3588,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 502
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 677
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 132
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 323
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 67
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3670,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 583
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 38
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 758
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 213
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 404
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 148
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3752,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43
+     ],
+     "wait_ms": 666
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 121
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 43,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 840
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39,
+      46
+     ],
+     "wait_ms": 296
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      43,
+      39
+     ],
+     "wait_ms": 486
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 231
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3833,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 20
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 747
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 202
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46
+     ],
+     "wait_ms": 377
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39
+     ],
+     "wait_ms": 567
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 312
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3914,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 101
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 39,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 828
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46,
+      45
+     ],
+     "wait_ms": 283
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39,
+      46
+     ],
+     "wait_ms": 458
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      39
+     ],
+     "wait_ms": 648
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 393
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 3996,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 184
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45
+     ],
+     "wait_ms": 366
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 3
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46
+     ],
+     "wait_ms": 540
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 731
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 475
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 4077,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 265
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45
+     ],
+     "wait_ms": 447
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 84
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46
+     ],
+     "wait_ms": 621
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 812
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 556
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 4159,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42
+     ],
+     "wait_ms": 347
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45
+     ],
+     "wait_ms": 528
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 165
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      46
+     ],
+     "wait_ms": 703
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 46,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 894
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 638
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  },
+  {
+   "ms": 4240,
+   "rows": [
+    {
+     "application_name": "eg-worker",
+     "pid": 38,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42
+     ],
+     "wait_ms": 428
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 41,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38,
+      44
+     ],
+     "wait_ms": 78
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 42,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45
+     ],
+     "wait_ms": 610
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 44,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47,
+      45,
+      42,
+      38
+     ],
+     "wait_ms": 247
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 45,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "tuple",
+     "blocking_pids": [
+      47
+     ],
+     "wait_ms": 785
+    },
+    {
+     "application_name": "eg-worker",
+     "pid": 47,
+     "state": "active",
+     "wait_event_type": "Lock",
+     "wait_event": "transactionid",
+     "blocking_pids": [
+      354
+     ],
+     "wait_ms": 719
+    },
+    {
+     "application_name": "release-task",
+     "pid": 354,
+     "state": "idle in transaction",
+     "wait_event_type": "Client",
+     "wait_event": "ClientRead",
+     "blocking_pids": [],
+     "wait_ms": null
+    }
+   ],
+   "workers": 10
+  }
+ ],
+ "local_process": {
+  "target_group": 1,
+  "binding": {
+   "pid": 354,
+   "client_port": 43170,
+   "process": 353,
+   "group": 1,
+   "started_ms": 480
+  }
+ }
+}

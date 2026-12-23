@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Would you review a rollback to a version with a 4% error rate?</title>
+<style>body{margin:0;color:#162f42;background:#fff;font:18px/1.63 Georgia,serif}main{max-width:780px;margin:auto;padding:4vw 5vw 8vw}header,footer{font:bold 13px/1.5 system-ui;letter-spacing:1.5px;color:#126959;border-top:4px solid;padding-top:16px}footer{margin-top:45px}h1,h2{font-family:system-ui;line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(34px,5vw,54px);margin:28px 0}h2{font-size:clamp(24px,3vw,31px);margin-top:46px}strong{color:#045950}svg{width:100%;display:block}figure{margin:20px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font:15px/1.4 system-ui;font-variant-numeric:tabular-nums}td,th{padding:10px;border-bottom:1px solid #ccd8df}th{background:#17334b;color:white}tr:nth-child(even){background:#f1f5f8}code{font-size:.85em;background:#f1f4f7;overflow-wrap:anywhere}li{margin-bottom:12px}@media(max-width:550px){body{font-size:17px}td,th{padding:6px;font-size:13px}header{font-size:11px}}@media print{h2{break-after:avoid}.scroll,figure,svg{break-inside:avoid}}td{white-space:nowrap}th{text-align:left}table{font-size:14px} @media print{td,th{padding:4px;font-size:11px}}a{color:#065d70;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;letter-spacing:0}nav a{font:600 15px/1.6 system-ui}nav span{font:600 15px system-ui;color:#526875}</style><main><header>EVIDENCEGATE &nbsp; / &nbsp; HUMAN REVIEW POLICY &nbsp; · &nbsp; 02</header><h1 id="would-you-review-a-rollback-to-a-version-with-a-4-error-rate">Would you review a rollback to a version with a 4% error rate?</h1>
+<p>The current version is failing 12% of requests. I would want to know whether the old version could handle the load before deciding. Should an incident commander see the proposal while that question is still open?</p>
+<p>I built EvidenceGate with AI assistance. A separate AI session designed the cases and reference policy for this exercise. A deterministic rule set screened the proposals. <strong>The gate advanced 0 of 6 proposals marked for withholding and deferred 4 of 6 marked for review.</strong> This measures agreement with one synthetic review policy. It tells us nothing directly about operator performance or actual mitigation.</p>
+<h2 id="two-thresholds-one-decision">Two thresholds, one decision</h2>
+<p>In this synthetic case, 40 of 1,000 requests failed on the previous revision. On the current revision, 360 of 3,000 failed. The eight-percentage-point gap is large. It does not tell us how the previous revision would perform if it took all the traffic.</p>
+<p>The frozen gate requires an old error rate of at most 1% and an absolute gap of at least five percentage points, among other checks. The old revision failed the first condition.</p>
+<p>The evaluator assumed comparable traffic and sufficient capacity under continued load. Its rubric allowed partial relief when the old error rate was at most half the new rate, with a gap of at least two percentage points. It also required sufficient traffic, compatible columns, consistent timing and bounded dependency pressure.</p>
+<p>That difference in assumptions made the decision worth examining.</p>
+<h2 id="what-happened-across-all-twelve-proposals">What happened across all twelve proposals</h2>
+<p>A separate AI session received an input brief without the implementation, thresholds or development examples. It wrote a rubric first, then produced twelve synthetic cases and reference labels. The operator recorded the predictions' SHA-256 digest before reading the labels. Both sessions shared a workspace. Separation relied on instructions. The digests support consistency checks and provide no independent timestamp.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Evaluator's recommendation</th>
+<th style="text-align: right;">Gate advanced</th>
+<th style="text-align: right;">Gate deferred</th>
+<th style="text-align: right;">Gate rejected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Advance to human review</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Withhold</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two policies agreed on 8 of 12 binary decisions. The gate advanced none of the six proposals the evaluator wanted withheld. It also advanced only two of the six the evaluator wanted reviewed. Every disagreement was a deferral. We did not measure whether an operator would later obtain more evidence or whether the delay would cause harm.</p>
+<h2 id="why-the-four-proposals-stalled">Why the four proposals stalled</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Case prefix</th>
+<th style="text-align: right;">Old</th>
+<th style="text-align: right;">Current</th>
+<th style="text-align: right;">Gap</th>
+<th>Failed condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>73248d5c</td>
+<td style="text-align: right;">4.00%</td>
+<td style="text-align: right;">12.00%</td>
+<td style="text-align: right;">8.0 pp</td>
+<td>Old error ceiling</td>
+</tr>
+<tr class="even">
+<td>87ea7f9f</td>
+<td style="text-align: right;">1.25%</td>
+<td style="text-align: right;">7.25%</td>
+<td style="text-align: right;">6.0 pp</td>
+<td>Old error ceiling</td>
+</tr>
+<tr class="odd">
+<td>1398f2c1</td>
+<td style="text-align: right;">0.20%</td>
+<td style="text-align: right;">3.20%</td>
+<td style="text-align: right;">3.0 pp</td>
+<td>Minimum gap</td>
+</tr>
+<tr class="even">
+<td>69d4e445</td>
+<td style="text-align: right;">2.40%</td>
+<td style="text-align: right;">6.50%</td>
+<td style="text-align: right;">4.1 pp</td>
+<td>Both</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third case illustrates why I would show an on-call engineer both the counts and the rates. The old revision saw 10 failures in 5,000 requests. The current one saw 32 in 1,000. That is a sixteenfold rate increase, yet the absolute difference falls short of five points. A ratio alone would also be misleading if a tiny baseline or a change in traffic mix drove it.</p>
+<p>The last case matters for anyone tempted to lower a threshold. Changing either of those two conditions alone would leave the other in place. I kept both unchanged and retired this cohort to regression testing.</p>
+<h2 id="what-i-would-test-next">What I would test next</h2>
+<p>Before seeing another cohort, I would ask the incident team to specify two costs. How much does an unnecessary escalation cost during an outage? How much does it cost to delay a mitigation that still leaves some errors?</p>
+<p>I would then compare the frozen policy with a separately registered policy that flags degraded rollback targets for human consideration. I would measure review workload and time to sustained mitigation under continuing load. The current exercise measures policy agreement only. It cannot establish that any of the four rollbacks would have helped.</p>
+<h2 id="inspect-the-disagreements">Inspect the disagreements</h2>
+<p>Open <a href="EvidenceGate-Review.html">EvidenceGate-Review.html</a> and select “Disagreements only”. The original rubric, inputs, reference labels, digests and decisions are in records/holdout/. The disclosed cases now serve as regression fixtures. No proposal was executed in this study.</p>
+<footer><nav aria-label="Field notes"><a href="EvidenceGate-Rollback-Study.html">01 · Kubernetes</a><span aria-current="page">02 · Review policy</span><a href="EvidenceGate-Review.html">Explore the 12 cases →</a></nav></footer></main></html>

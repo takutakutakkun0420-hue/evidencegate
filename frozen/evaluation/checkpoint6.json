@@ -1,0 +1,9 @@
+{
+  "pull.py": "4f9b342c6d5b13fd8f2ffadd6b6ae72012ede020010eab5b373737df1c33f38b",
+  "ownership.py": "7eb2f50bb2b69bb6a58bb547aabc93407897bd9148df9ac1e1afe66a6e3705ae",
+  "evaluate.py": "35371ec2bc0c56fb7881a033e50c30efd961efd6070842b7f1f0cccc0ca34e6c",
+  "tally.py": "eb73b378f4df50d8300e6bf121d6d005d9e87386977cccb0fed0205489dc26a1",
+  "evaluation/freeze.json": "d2f75f72b27333749cc7a4467ae1af6b7080dbb1816b2b119f5c3048b1cab15b",
+  "evaluation/pod.json": "57d002c6d8c1fb4bb601507f92d52513af0597119fc83ef0882484bcc4b3ae96",
+  "evaluation/job.json": "4db98ddaa965a3a7b78d951edbc6649b5e82ae0efaa8ceeb84ffcb17e5963eb2"
+}

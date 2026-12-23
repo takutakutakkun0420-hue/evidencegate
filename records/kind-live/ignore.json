@@ -1,0 +1,861 @@
+{
+  "snapshot": {
+    "backend": {
+      "pid": 85,
+      "backend_start": "2026-12-23T01:01:51.011256+00:00",
+      "client_addr": "10.244.0.11"
+    },
+    "items": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "78f6b6d4cc"
+          },
+          "name": "api-78f6b6d4cc-dm4rh",
+          "namespace": "trial-ignore",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-78f6b6d4cc",
+              "uid": "7480aa85-d89e-4102-883c-c706db835354"
+            }
+          ],
+          "uid": "a60dda95-9649-4dfb-8bce-00751770f2f0"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.11",
+          "startTime": "2026-12-23T01:01:50Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "deletionTimestamp": "2026-12-23T01:02:20Z",
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f88fc49cd"
+          },
+          "name": "api-7f88fc49cd-8blgc",
+          "namespace": "trial-ignore",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-7f88fc49cd",
+              "uid": "a1cc94f1-bd9e-4f8c-93b7-fe5149bb2dae"
+            }
+          ],
+          "uid": "f875cfa5-1a3f-4d14-bfb6-f1d58c0c9186"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Succeeded",
+          "podIP": "10.244.0.10",
+          "startTime": "2026-12-23T01:01:50Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "db"
+          },
+          "name": "db",
+          "namespace": "trial-ignore",
+          "uid": "0c2d41e7-c9ee-4777-9281-b3b75e99945e"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.9",
+          "startTime": "2026-12-23T01:01:47Z"
+        }
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "78f6b6d4cc"
+          },
+          "name": "api-78f6b6d4cc",
+          "namespace": "trial-ignore",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "74cc3bc3-780e-4933-8ee2-121cc48cdc58"
+            }
+          ],
+          "uid": "7480aa85-d89e-4102-883c-c706db835354"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f88fc49cd"
+          },
+          "name": "api-7f88fc49cd",
+          "namespace": "trial-ignore",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "74cc3bc3-780e-4933-8ee2-121cc48cdc58"
+            }
+          ],
+          "uid": "a1cc94f1-bd9e-4f8c-93b7-fe5149bb2dae"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "api",
+          "namespace": "trial-ignore",
+          "uid": "74cc3bc3-780e-4933-8ee2-121cc48cdc58"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      }
+    ],
+    "captured_at": "2026-12-23T01:01:51.597841+00:00",
+    "path": "direct",
+    "target": {
+      "deployment_uid": "74cc3bc3-780e-4933-8ee2-121cc48cdc58",
+      "replicaset_uid": "7480aa85-d89e-4102-883c-c706db835354"
+    }
+  },
+  "ownership": {
+    "attribution": "TARGET_REPLICA_SET",
+    "decision": "NEEDS_EVIDENCE",
+    "session_exit_verified": false
+  },
+  "baseline_free": false,
+  "samples": [
+    [
+      1,
+      252,
+      true,
+      false,
+      308,
+      "present"
+    ],
+    [
+      459,
+      662,
+      true,
+      false,
+      719,
+      "terminating"
+    ],
+    [
+      870,
+      1044,
+      true,
+      false,
+      1098,
+      "terminating"
+    ],
+    [
+      1250,
+      1384,
+      true,
+      false,
+      1441,
+      "terminating"
+    ],
+    [
+      1594,
+      1766,
+      true,
+      false,
+      1820,
+      "terminating"
+    ],
+    [
+      1975,
+      2151,
+      true,
+      false,
+      2213,
+      "terminating"
+    ],
+    [
+      2365,
+      2613,
+      true,
+      false,
+      2686,
+      "terminating"
+    ],
+    [
+      2841,
+      2987,
+      true,
+      false,
+      3040,
+      "terminating"
+    ],
+    [
+      3192,
+      3323,
+      true,
+      false,
+      3382,
+      "terminating"
+    ],
+    [
+      3533,
+      3710,
+      true,
+      false,
+      3803,
+      "terminating"
+    ],
+    [
+      3959,
+      4123,
+      true,
+      false,
+      4183,
+      "terminating"
+    ],
+    [
+      4333,
+      4513,
+      true,
+      false,
+      4573,
+      "terminating"
+    ],
+    [
+      4728,
+      4861,
+      true,
+      false,
+      4915,
+      "terminating"
+    ],
+    [
+      5068,
+      5230,
+      true,
+      false,
+      5287,
+      "terminating"
+    ],
+    [
+      5441,
+      5588,
+      true,
+      false,
+      5643,
+      "terminating"
+    ],
+    [
+      5795,
+      5954,
+      true,
+      false,
+      6007,
+      "terminating"
+    ],
+    [
+      6159,
+      6311,
+      true,
+      false,
+      6368,
+      "terminating"
+    ],
+    [
+      6520,
+      6665,
+      true,
+      false,
+      6718,
+      "terminating"
+    ],
+    [
+      6869,
+      6999,
+      true,
+      false,
+      7052,
+      "terminating"
+    ],
+    [
+      7204,
+      7338,
+      true,
+      false,
+      7396,
+      "terminating"
+    ],
+    [
+      7548,
+      7731,
+      true,
+      false,
+      7785,
+      "terminating"
+    ],
+    [
+      7937,
+      8112,
+      true,
+      false,
+      8163,
+      "terminating"
+    ],
+    [
+      8317,
+      8482,
+      true,
+      false,
+      8543,
+      "terminating"
+    ],
+    [
+      8694,
+      8841,
+      true,
+      false,
+      8927,
+      "terminating"
+    ],
+    [
+      9079,
+      9209,
+      true,
+      false,
+      9260,
+      "terminating"
+    ],
+    [
+      9414,
+      9573,
+      true,
+      false,
+      9629,
+      "terminating"
+    ],
+    [
+      9783,
+      9949,
+      true,
+      false,
+      10008,
+      "terminating"
+    ],
+    [
+      10164,
+      10316,
+      true,
+      false,
+      10371,
+      "terminating"
+    ],
+    [
+      10522,
+      10647,
+      true,
+      false,
+      10700,
+      "terminating"
+    ],
+    [
+      10851,
+      10976,
+      true,
+      false,
+      11033,
+      "terminating"
+    ],
+    [
+      11184,
+      11341,
+      true,
+      false,
+      11390,
+      "terminating"
+    ],
+    [
+      11545,
+      11682,
+      true,
+      false,
+      11736,
+      "terminating"
+    ],
+    [
+      11897,
+      12023,
+      true,
+      false,
+      12077,
+      "terminating"
+    ],
+    [
+      12229,
+      12369,
+      true,
+      false,
+      12431,
+      "terminating"
+    ],
+    [
+      12582,
+      12728,
+      true,
+      false,
+      12793,
+      "terminating"
+    ],
+    [
+      12946,
+      13086,
+      true,
+      false,
+      13143,
+      "terminating"
+    ],
+    [
+      13296,
+      13451,
+      true,
+      false,
+      13504,
+      "terminating"
+    ],
+    [
+      13660,
+      13815,
+      true,
+      false,
+      13874,
+      "terminating"
+    ],
+    [
+      14027,
+      14187,
+      true,
+      false,
+      14279,
+      "terminating"
+    ],
+    [
+      14431,
+      14560,
+      true,
+      false,
+      14610,
+      "terminating"
+    ],
+    [
+      14763,
+      14896,
+      true,
+      false,
+      14947,
+      "terminating"
+    ],
+    [
+      15098,
+      15270,
+      true,
+      false,
+      15326,
+      "terminating"
+    ],
+    [
+      15478,
+      15670,
+      true,
+      false,
+      15725,
+      "terminating"
+    ],
+    [
+      15878,
+      16063,
+      true,
+      false,
+      16121,
+      "terminating"
+    ],
+    [
+      16276,
+      16417,
+      true,
+      false,
+      16479,
+      "terminating"
+    ],
+    [
+      16630,
+      16785,
+      true,
+      false,
+      16843,
+      "terminating"
+    ],
+    [
+      16996,
+      17170,
+      true,
+      false,
+      17227,
+      "terminating"
+    ],
+    [
+      17379,
+      17553,
+      true,
+      false,
+      17613,
+      "terminating"
+    ],
+    [
+      17767,
+      17948,
+      true,
+      false,
+      18005,
+      "terminating"
+    ],
+    [
+      18156,
+      18291,
+      true,
+      false,
+      18346,
+      "terminating"
+    ],
+    [
+      18497,
+      18614,
+      true,
+      false,
+      18669,
+      "terminating"
+    ],
+    [
+      18823,
+      19035,
+      true,
+      false,
+      19086,
+      "terminating"
+    ],
+    [
+      19242,
+      19363,
+      true,
+      false,
+      19416,
+      "terminating"
+    ],
+    [
+      19569,
+      19720,
+      true,
+      false,
+      19812,
+      "terminating"
+    ],
+    [
+      19963,
+      20095,
+      true,
+      false,
+      20148,
+      "terminating"
+    ],
+    [
+      20299,
+      20440,
+      true,
+      false,
+      20507,
+      "terminating"
+    ],
+    [
+      20659,
+      20799,
+      true,
+      false,
+      20864,
+      "terminating"
+    ],
+    [
+      21020,
+      21158,
+      true,
+      false,
+      21210,
+      "terminating"
+    ],
+    [
+      21363,
+      21514,
+      true,
+      false,
+      21571,
+      "terminating"
+    ],
+    [
+      21724,
+      21853,
+      true,
+      false,
+      21906,
+      "terminating"
+    ],
+    [
+      22057,
+      22252,
+      true,
+      false,
+      22305,
+      "terminating"
+    ],
+    [
+      22456,
+      22576,
+      true,
+      false,
+      22631,
+      "terminating"
+    ],
+    [
+      22783,
+      22950,
+      true,
+      false,
+      23024,
+      "terminating"
+    ],
+    [
+      23179,
+      23338,
+      true,
+      false,
+      23394,
+      "terminating"
+    ],
+    [
+      23545,
+      23708,
+      true,
+      false,
+      23770,
+      "terminating"
+    ],
+    [
+      23924,
+      24078,
+      true,
+      false,
+      24140,
+      "terminating"
+    ],
+    [
+      24294,
+      24439,
+      true,
+      false,
+      24503,
+      "terminating"
+    ],
+    [
+      24659,
+      24826,
+      true,
+      false,
+      24894,
+      "terminating"
+    ],
+    [
+      25048,
+      25216,
+      true,
+      false,
+      25271,
+      "terminating"
+    ],
+    [
+      25427,
+      25543,
+      true,
+      false,
+      25601,
+      "terminating"
+    ],
+    [
+      25753,
+      25915,
+      true,
+      false,
+      25970,
+      "terminating"
+    ],
+    [
+      26124,
+      26285,
+      true,
+      false,
+      26338,
+      "terminating"
+    ],
+    [
+      26492,
+      26614,
+      true,
+      false,
+      26669,
+      "terminating"
+    ],
+    [
+      26820,
+      26959,
+      true,
+      false,
+      27012,
+      "terminating"
+    ],
+    [
+      27165,
+      27289,
+      true,
+      false,
+      27343,
+      "terminating"
+    ],
+    [
+      27496,
+      27678,
+      true,
+      false,
+      27733,
+      "terminating"
+    ],
+    [
+      27888,
+      28051,
+      true,
+      false,
+      28121,
+      "terminating"
+    ],
+    [
+      28273,
+      28394,
+      true,
+      false,
+      28451,
+      "terminating"
+    ],
+    [
+      28606,
+      28759,
+      true,
+      false,
+      28814,
+      "terminating"
+    ],
+    [
+      28966,
+      29097,
+      true,
+      false,
+      29149,
+      "terminating"
+    ],
+    [
+      29305,
+      29445,
+      true,
+      false,
+      29501,
+      "terminating"
+    ],
+    [
+      29653,
+      29807,
+      true,
+      false,
+      29861,
+      "terminating"
+    ],
+    [
+      30013,
+      30225,
+      true,
+      false,
+      30317,
+      "terminating"
+    ],
+    [
+      30472,
+      30745,
+      false,
+      true,
+      30822,
+      "terminating"
+    ],
+    [
+      30974,
+      31324,
+      false,
+      true,
+      31388,
+      "gone"
+    ]
+  ],
+  "mode": "ignore",
+  "undo_return_ms": 96,
+  "rollout_status_ms": 510,
+  "complete": true
+}

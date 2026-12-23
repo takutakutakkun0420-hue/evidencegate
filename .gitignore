@@ -1,0 +1,5 @@
+field-run.*/
+__pycache__/
+*.gguf
+.env*
+hosted-private/

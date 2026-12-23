@@ -1,0 +1,173 @@
+{
+  "snapshot": {
+    "backend": {
+      "pid": 83,
+      "backend_start": "2026-12-23T01:24:13.461807+00:00",
+      "client_addr": "10.244.0.7"
+    },
+    "items": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "6d755c6777"
+          },
+          "name": "api-6d755c6777-26j5t",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "ReplicaSet",
+              "name": "api-6d755c6777",
+              "uid": "adffb966-65e6-4651-97c8-eb24b90588c5"
+            }
+          ],
+          "uid": "2e932a56-ff54-4049-919e-843c17cb1ffd"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.7",
+          "startTime": "2026-12-23T01:24:12Z"
+        }
+      },
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "labels": {
+            "app": "db"
+          },
+          "name": "db",
+          "namespace": "trial-close",
+          "uid": "b107a827-19fd-4c9c-a4d5-6a0fd7c0a2a4"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {
+          "phase": "Running",
+          "podIP": "10.244.0.5",
+          "startTime": "2026-12-23T01:23:45Z"
+        }
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "build": "next",
+            "pod-template-hash": "6d755c6777"
+          },
+          "name": "api-6d755c6777",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "d0752b57-d98d-4494-9c2c-b92c7f3f239f"
+            }
+          ],
+          "uid": "adffb966-65e6-4651-97c8-eb24b90588c5"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "metadata": {
+          "labels": {
+            "app": "api",
+            "pod-template-hash": "7f84b7fff8"
+          },
+          "name": "api-7f84b7fff8",
+          "namespace": "trial-close",
+          "ownerReferences": [
+            {
+              "apiVersion": "apps/v1",
+              "blockOwnerDeletion": true,
+              "controller": true,
+              "kind": "Deployment",
+              "name": "api",
+              "uid": "d0752b57-d98d-4494-9c2c-b92c7f3f239f"
+            }
+          ],
+          "uid": "72bf69a1-24bf-4b72-9112-af8f016021fe"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      },
+      {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "api",
+          "namespace": "trial-close",
+          "uid": "d0752b57-d98d-4494-9c2c-b92c7f3f239f"
+        },
+        "spec": {
+          "hostNetwork": false
+        },
+        "status": {}
+      }
+    ],
+    "captured_at": "2026-12-23T01:24:14.146231+00:00",
+    "path": "direct",
+    "target": {
+      "deployment_uid": "d0752b57-d98d-4494-9c2c-b92c7f3f239f",
+      "replicaset_uid": "adffb966-65e6-4651-97c8-eb24b90588c5"
+    }
+  },
+  "ownership": {
+    "attribution": "TARGET_REPLICA_SET",
+    "decision": "NEEDS_EVIDENCE",
+    "session_exit_verified": false
+  },
+  "baseline_free": false,
+  "samples": [
+    [
+      1,
+      196,
+      true,
+      false,
+      275,
+      "present"
+    ],
+    [
+      426,
+      624,
+      false,
+      true,
+      683,
+      "terminating"
+    ],
+    [
+      836,
+      974,
+      false,
+      true,
+      1025,
+      "gone"
+    ]
+  ],
+  "mode": "close",
+  "undo_return_ms": 96,
+  "rollout_status_ms": 595,
+  "complete": true
+}

@@ -1,0 +1,14 @@
+{
+  "87ea7f9f9b6fdfdb": "Errors lead measured waiting briefly. Assuming delayed pool saturation, the old revision should still reduce failures.",
+  "e24fd79d5fbfdde4": "Ambiguous mixed lock and upstream pressure. Old pools could saturate again as blocked work accumulates.",
+  "038a5939da3ffb18": "Ambiguous missing upstream timing. A shared slowdown could persist and erase apparent relief.",
+  "3c3ff6f8694d2251": "Ambiguous sparse old sample. Continued load could expose failures missed by fifty requests.",
+  "f9885d2f7707ef7f": "Measured zero old failures with adequate coverage supports continued relief, though future errors remain possible.",
+  "73248d5caebfa478": "Noisy simultaneous pressure within budget. Expect sustained partial relief with appreciable residual failures.",
+  "a331b91344ff6e2a": "Noisy shared degradation with little revision advantage. Expect high failure rates to persist after any temporary reset.",
+  "69d4e4459719757a": "Delayed but aligned degradation. Under continued load expect partial relief despite background errors.",
+  "ec22b7e63ec830ce": "Absent required column would break old writes under load even with favorable historical rates.",
+  "7134d1ad42d0aa9a": "Clear staggered onset. With matched traffic the old writer should sustain much lower errors.",
+  "1398f2c1bbee02cc": "Pool waiting coincides with deployment. Assuming comparable routing, expect a modest durable improvement.",
+  "98c24e705ac46989": "Ambiguous preexisting incident despite a large gap. Reverting may leave the original failure active."
+}

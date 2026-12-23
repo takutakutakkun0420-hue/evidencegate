@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The rollout succeeded. The row was still locked 29.5 seconds later.</title>
+<style>body{margin:0;color:#162f42;background:#fff;font:18px/1.63 Georgia,serif}main{max-width:780px;margin:auto;padding:4vw 5vw 8vw}header,footer{font:bold 13px/1.5 system-ui;letter-spacing:1.5px;color:#126959;border-top:4px solid;padding-top:16px}footer{margin-top:45px}h1,h2{font-family:system-ui;line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(34px,5vw,54px);margin:28px 0}h2{font-size:clamp(24px,3vw,31px);margin-top:46px}strong{color:#045950}svg{width:100%;display:block}figure{margin:20px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font:15px/1.4 system-ui;font-variant-numeric:tabular-nums}td,th{padding:10px;border-bottom:1px solid #ccd8df}th{background:#17334b;color:white}tr:nth-child(even){background:#f1f5f8}code{font-size:.85em;background:#f1f4f7;overflow-wrap:anywhere}li{margin-bottom:12px}@media(max-width:550px){body{font-size:17px}td,th{padding:6px;font-size:13px}header{font-size:11px}}@media print{h2{break-after:avoid}.scroll,figure,svg{break-inside:avoid}}td{white-space:nowrap}th{text-align:left}table{font-size:14px} @media print{td,th{padding:4px;font-size:11px}}a{color:#065d70;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;letter-spacing:0}nav a{font:600 15px/1.6 system-ui}nav span{font:600 15px system-ui;color:#526875}</style><main><header>EVIDENCEGATE &nbsp; / &nbsp; KUBERNETES ROLLBACK &nbsp; · &nbsp; 01</header><h1 id="the-rollout-succeeded-the-row-was-still-locked-295-seconds-later">The rollout succeeded. The row was still locked 29.5 seconds later.</h1>
+<p>In three local Kubernetes trials, rollout status returned success in under 600 ms. A SQL probe <strong>started more than 29.5 seconds after that success</strong> still failed to acquire the row in every trial where the worker ignored SIGTERM.</p>
+<p>This is consistent with <a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#terminating-pods">Kubernetes Deployment semantics</a>. Terminating Pods can still exist when the replacement replicas are available. The lab explicitly configured a 30-second grace period. The risk arises when automation treats Deployment status as proof that a database operation can proceed.</p>
+<p>As an SRE, I want a recovery agent to tell me what changed for the request that was stuck. In this lab I reduced that question to one row, one competing transaction and a second client trying to acquire the same row.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" role="img" aria-label="Three observed response gaps per condition in milliseconds">
+<rect width="720" height="292" fill="#102d39" rx="14"/><g font-family="Arial,sans-serif" fill="#fff">
+<text x="26" y="37" font-weight="bold" font-size="21">Rollout success → first free SQL response</text>
+<text x="26" y="64" fill="#b7ced8" font-size="16">Elapsed milliseconds   /   three trials per condition</text><text x="300" y="100" font-size="15" text-anchor="middle" fill="#b7ced8">RUN 01</text><text x="453" y="100" font-size="15" text-anchor="middle" fill="#b7ced8">RUN 02</text><text x="606" y="100" font-size="15" text-anchor="middle" fill="#b7ced8">RUN 03</text><path d="M26 110H694" stroke="#395360"/><text x="26" y="136" font-size="20">Handles TERM</text><text x="300" y="136" font-size="22" text-anchor="middle" font-weight="bold" fill="#8ce3cf">141</text><text x="453" y="136" font-size="22" text-anchor="middle" font-weight="bold" fill="#8ce3cf">258</text><text x="606" y="136" font-size="22" text-anchor="middle" font-weight="bold" fill="#8ce3cf">29</text><path d="M26 158H694" stroke="#395360"/><text x="26" y="184" font-size="20">Ignores TERM</text><text x="300" y="184" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffbc88">30,235</text><text x="453" y="184" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffbc88">30,310</text><text x="606" y="184" font-size="22" text-anchor="middle" font-weight="bold" fill="#ffbc88">30,145</text><path d="M26 206H694" stroke="#395360"/><text x="26" y="232" font-size="20">Independent Job</text><text x="300" y="232" font-size="22" text-anchor="middle" font-weight="bold" fill="#e5ecf1">—</text><text x="453" y="232" font-size="22" text-anchor="middle" font-weight="bold" fill="#e5ecf1">—</text><text x="606" y="232" font-size="22" text-anchor="middle" font-weight="bold" fill="#e5ecf1">—</text><text x="26" y="271" font-size="16" fill="#b7ced8">—   No successful probe before Job cleanup</text></g></svg></p>
+<h2 id="same-ownership-different-result">Same ownership, different result</h2>
+<p>I used a disposable kind cluster for each run. A worker held an uncommitted update in PostgreSQL. After confirming contention, the harness submitted a Deployment rollback. It timed the two kubectl calls while a second thread probed the row with <code>FOR UPDATE NOWAIT</code> and then checked the outgoing API Pod.</p>
+<ul>
+<li><strong>Close.</strong> The worker rolled back its transaction and exited on SIGTERM. In all three runs the first successful SQL call straddled the rollout status response. We cannot tell which underlying event happened first.</li>
+<li><strong>Ignore.</strong> The same owner type, a different signal handler. The worker ignored SIGTERM with a 30-second termination grace period. The first successful SQL response came <strong>30.145–30.310 seconds after status</strong>. The experiment did not timestamp signal delivery or process death.</li>
+<li><strong>Job.</strong> A separate Job held the row. The outgoing API Pod disappeared from the list in 0.980–1.914 seconds. Probes started several seconds later still encountered contention. All three post-deletion checks found the tracked backend absent and the row available. Those cleanup checks had no timestamps.</li>
+</ul>
+<h2 id="read-all-nine-observations">Read all nine observations</h2>
+<p>Times are client milliseconds since just before undo submission. SQL columns show request–response windows. Status and Pod absence are response times. The gap subtracts status from the first successful SQL response. A dash means we saw no success before cleanup.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th style="text-align: right;">Run</th>
+<th style="text-align: right;">Status</th>
+<th style="text-align: right;">Last blocked</th>
+<th style="text-align: right;">First free</th>
+<th style="text-align: right;">Gap</th>
+<th style="text-align: right;">Pod absent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Close</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">551</td>
+<td style="text-align: right;">1–322</td>
+<td style="text-align: right;">548–692</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">1,467</td>
+</tr>
+<tr class="even">
+<td>Close</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">403</td>
+<td style="text-align: right;">1–185</td>
+<td style="text-align: right;">393–661</td>
+<td style="text-align: right;">258</td>
+<td style="text-align: right;">1,126</td>
+</tr>
+<tr class="odd">
+<td>Close</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">595</td>
+<td style="text-align: right;">1–196</td>
+<td style="text-align: right;">426–624</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">1,025</td>
+</tr>
+<tr class="even">
+<td>Ignore</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">510</td>
+<td style="text-align: right;">30,013–30,225</td>
+<td style="text-align: right;">30,472–30,745</td>
+<td style="text-align: right;">30,235</td>
+<td style="text-align: right;">31,388</td>
+</tr>
+<tr class="odd">
+<td>Ignore</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">552</td>
+<td style="text-align: right;">30,359–30,499</td>
+<td style="text-align: right;">30,720–30,862</td>
+<td style="text-align: right;">30,310</td>
+<td style="text-align: right;">31,236</td>
+</tr>
+<tr class="even">
+<td>Ignore</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">471</td>
+<td style="text-align: right;">30,164–30,291</td>
+<td style="text-align: right;">30,496–30,616</td>
+<td style="text-align: right;">30,145</td>
+<td style="text-align: right;">31,372</td>
+</tr>
+<tr class="odd">
+<td>Job</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">554</td>
+<td style="text-align: right;">5,603–5,758</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1,065</td>
+</tr>
+<tr class="even">
+<td>Job</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">5,472–5,626</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1,914</td>
+</tr>
+<tr class="odd">
+<td>Job</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">448</td>
+<td style="text-align: right;">5,416–5,584</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">980</td>
+</tr>
+</tbody>
+</table></div>
+<p>The strongest evidence comes from the last failed probes. Subtracting status from their <strong>start</strong> times gives 29,503, 29,807 and 29,693 ms in the ignore trials. Even a slow response to an earlier request cannot explain these observations. We did not continuously monitor the lock between probes.</p>
+<h2 id="where-automation-can-go-wrong">Where automation can go wrong</h2>
+<p>A controller that closes the incident on rollout success would have missed every late conflict in the ignore trials. A controller that treats a still-blocked row as a reason to roll back again would also need to distinguish a terminating worker from an independent Job.</p>
+<p>EvidenceGate linked the database peer to the expected workload in all nine snapshots. The attribution check returned <code>NEEDS_EVIDENCE</code> every time. The harness performed the rollbacks separately. The lab used direct connections and a known test session. A shared proxy could invalidate the IP mapping. No AI agent made changes, and this worker served no HTTP traffic.</p>
+<h2 id="reproduction-and-limits">Reproduction and limits</h2>
+<p>I built the harness with AI assistance. Kubernetes was v1.37.0 throughout. Trial 1 used kubectl v1.35.0, outside the supported range. Trials 2 and 3 used v1.38.0. The pattern repeated in both later runs. This small series cannot isolate client-version effects or predict production recovery times.</p>
+<p>Run <code>python3 -B verify_study.py</code> with Python 3.11 or later. It checks all twelve files and recomputes nine observations. The collector confirmed that trial 1 matched the Mac originals byte for byte. Trials 2 and 3 use the supplied JSON files directly.</p>
+<h2 id="how-i-would-change-the-recovery-runbook">How I would change the recovery runbook</h2>
+<p>The experiment tested worker shutdown and row acquisition. These operational recommendations need validation against your own workload.</p>
+<ol type="1">
+<li><strong>Drain work deliberately.</strong> On SIGTERM, stop accepting work. Give in-flight requests a bounded opportunity to finish. Roll back unfinished transactions before returning connections to the pool. Test the shutdown path with a blocked request and verify that the deadline fits inside the Pod grace period.</li>
+<li><strong>Limit abandoned transactions.</strong> Evaluate PostgreSQL’s <a href="https://www.postgresql.org/docs/16/runtime-config-client.html#GUC-IDLE-IN-TRANSACTION-SESSION-TIMEOUT">idle_in_transaction_session_timeout</a> for the affected application role. It terminates sessions left idle in a transaction. An actively executing statement needs a different control. Test pool reconnection and legitimate pauses before choosing a value.</li>
+<li><strong>Check the affected operation.</strong> For a known waiting backend, inspect <a href="https://www.postgresql.org/docs/16/functions-info.html">pg_blocking_pids()</a> while it waits. An empty list after the waiter times out proves little. In this lab NOWAIT failed immediately. In production, prefer existing request telemetry or a bounded, approved canary. Confirm sustained recovery before closing the incident.</li>
+<li><strong>Reconcile the desired revision.</strong> The client warned that undo left the last-applied annotation unchanged. Separately, a GitOps controller with <a href="https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/">self-healing enabled</a> may reapply the revision in Git. Coordinate the emergency change with the owner of that configuration and verify the next reconciliation. This lab had no GitOps controller.</li>
+</ol>
+<h2 id="three-questions-for-the-next-incident">Three questions for the next incident</h2>
+<ol type="1">
+<li><strong>Who owns the blocker?</strong> Trace the waiting operation to the blocking session and its workload. Mark uncertain links.</li>
+<li><strong>What will this change stop?</strong> Check whether the holder belongs to the affected revision, how it terminates and what can outlive it.</li>
+<li><strong>What would demonstrate recovery?</strong> Choose a bounded resource check, a user-facing signal under sustained load and a deadline for escalation before taking another action.</li>
+</ol>
+<footer><nav aria-label="Field notes"><span aria-current="page">01 · Kubernetes</span><a href="EvidenceGate-Review-Study.html">02 · Review policy</a><a href="EvidenceGate-Review.html">Explore the 12 cases →</a></nav></footer></main></html>

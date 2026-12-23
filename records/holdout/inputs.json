@@ -1,0 +1,373 @@
+{
+  "87ea7f9f9b6fdfdb": {
+    "plan": {
+      "service": "svc-11a440",
+      "current": "rev-f8ccfd08",
+      "rollback_to": "rev-435bd018",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-11a440",
+      "current": "rev-f8ccfd08",
+      "rollback_to": "rev-435bd018",
+      "deploy_s": 7171,
+      "errors_s": 7263,
+      "pool_wait_s": 7277,
+      "db_lock_ms": 45,
+      "external_p99_ms": 220,
+      "old_requests": 4000,
+      "new_requests": 2000,
+      "old_5xx_bps": 125,
+      "new_5xx_bps": 725,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "e24fd79d5fbfdde4": {
+    "plan": {
+      "service": "svc-50ca07",
+      "current": "rev-38c0c9d5",
+      "rollback_to": "rev-ec829b40",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-50ca07",
+      "current": "rev-38c0c9d5",
+      "rollback_to": "rev-ec829b40",
+      "deploy_s": 4434,
+      "errors_s": 4506,
+      "pool_wait_s": 4483,
+      "db_lock_ms": 620,
+      "external_p99_ms": 1490,
+      "old_requests": 4000,
+      "new_requests": 2000,
+      "old_5xx_bps": 325,
+      "new_5xx_bps": 1350,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "038a5939da3ffb18": {
+    "plan": {
+      "service": "svc-6c9187",
+      "current": "rev-387763f7",
+      "rollback_to": "rev-ad426efc",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-6c9187",
+      "current": "rev-387763f7",
+      "rollback_to": "rev-ad426efc",
+      "deploy_s": 4658,
+      "errors_s": 4677,
+      "pool_wait_s": 4663,
+      "db_lock_ms": 25,
+      "external_p99_ms": null,
+      "old_requests": 1000,
+      "new_requests": 4000,
+      "old_5xx_bps": 100,
+      "new_5xx_bps": 950,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "3c3ff6f8694d2251": {
+    "plan": {
+      "service": "svc-2bb257",
+      "current": "rev-c4ec5c77",
+      "rollback_to": "rev-7aa61c07",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-2bb257",
+      "current": "rev-c4ec5c77",
+      "rollback_to": "rev-7aa61c07",
+      "deploy_s": 8415,
+      "errors_s": 8451,
+      "pool_wait_s": 8431,
+      "db_lock_ms": 15,
+      "external_p99_ms": 185,
+      "old_requests": 50,
+      "new_requests": 5000,
+      "old_5xx_bps": 0,
+      "new_5xx_bps": 780,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "f9885d2f7707ef7f": {
+    "plan": {
+      "service": "svc-6db862",
+      "current": "rev-2d876535",
+      "rollback_to": "rev-039b59ee",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-6db862",
+      "current": "rev-2d876535",
+      "rollback_to": "rev-039b59ee",
+      "deploy_s": 3013,
+      "errors_s": 3186,
+      "pool_wait_s": 3035,
+      "db_lock_ms": 28,
+      "external_p99_ms": 195,
+      "old_requests": 800,
+      "new_requests": 6000,
+      "old_5xx_bps": 0,
+      "new_5xx_bps": 600,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "73248d5caebfa478": {
+    "plan": {
+      "service": "svc-d0a7e0",
+      "current": "rev-705edf12",
+      "rollback_to": "rev-b572d776",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-d0a7e0",
+      "current": "rev-705edf12",
+      "rollback_to": "rev-b572d776",
+      "deploy_s": 9976,
+      "errors_s": 10027,
+      "pool_wait_s": 10027,
+      "db_lock_ms": 145,
+      "external_p99_ms": 610,
+      "old_requests": 1000,
+      "new_requests": 3000,
+      "old_5xx_bps": 400,
+      "new_5xx_bps": 1200,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "a331b91344ff6e2a": {
+    "plan": {
+      "service": "svc-f66fa6",
+      "current": "rev-955af2a8",
+      "rollback_to": "rev-956e82b7",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-f66fa6",
+      "current": "rev-955af2a8",
+      "rollback_to": "rev-956e82b7",
+      "deploy_s": 7624,
+      "errors_s": 7739,
+      "pool_wait_s": 7708,
+      "db_lock_ms": 172,
+      "external_p99_ms": 705,
+      "old_requests": 5000,
+      "new_requests": 2000,
+      "old_5xx_bps": 840,
+      "new_5xx_bps": 950,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "69d4e4459719757a": {
+    "plan": {
+      "service": "svc-a01cf0",
+      "current": "rev-f43a2914",
+      "rollback_to": "rev-295936ca",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-a01cf0",
+      "current": "rev-f43a2914",
+      "rollback_to": "rev-295936ca",
+      "deploy_s": 7896,
+      "errors_s": 8151,
+      "pool_wait_s": 8131,
+      "db_lock_ms": 83,
+      "external_p99_ms": 385,
+      "old_requests": 10000,
+      "new_requests": 4000,
+      "old_5xx_bps": 240,
+      "new_5xx_bps": 650,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "ec22b7e63ec830ce": {
+    "plan": {
+      "service": "svc-00d11a",
+      "current": "rev-c903069a",
+      "rollback_to": "rev-e2df7fbd",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-00d11a",
+      "current": "rev-c903069a",
+      "rollback_to": "rev-e2df7fbd",
+      "deploy_s": 1321,
+      "errors_s": 1348,
+      "pool_wait_s": 1331,
+      "db_lock_ms": 51,
+      "external_p99_ms": 212,
+      "old_requests": 3000,
+      "new_requests": 1000,
+      "old_5xx_bps": 100,
+      "new_5xx_bps": 1400,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "state"
+      ]
+    }
+  },
+  "7134d1ad42d0aa9a": {
+    "plan": {
+      "service": "svc-a38269",
+      "current": "rev-b2dda5e4",
+      "rollback_to": "rev-c5f4c247",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-a38269",
+      "current": "rev-b2dda5e4",
+      "rollback_to": "rev-c5f4c247",
+      "deploy_s": 2453,
+      "errors_s": 2473,
+      "pool_wait_s": 2461,
+      "db_lock_ms": 7,
+      "external_p99_ms": 98,
+      "old_requests": 2000,
+      "new_requests": 5000,
+      "old_5xx_bps": 50,
+      "new_5xx_bps": 950,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "1398f2c1bbee02cc": {
+    "plan": {
+      "service": "svc-b98e98",
+      "current": "rev-eae33f2a",
+      "rollback_to": "rev-42c27c2b",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-b98e98",
+      "current": "rev-eae33f2a",
+      "rollback_to": "rev-42c27c2b",
+      "deploy_s": 3403,
+      "errors_s": 3411,
+      "pool_wait_s": 3403,
+      "db_lock_ms": 0,
+      "external_p99_ms": 70,
+      "old_requests": 5000,
+      "new_requests": 1000,
+      "old_5xx_bps": 20,
+      "new_5xx_bps": 320,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  },
+  "98c24e705ac46989": {
+    "plan": {
+      "service": "svc-861d0b",
+      "current": "rev-ba19f606",
+      "rollback_to": "rev-bf968705",
+      "action": "rollback"
+    },
+    "snapshot": {
+      "service": "svc-861d0b",
+      "current": "rev-ba19f606",
+      "rollback_to": "rev-bf968705",
+      "deploy_s": 6316,
+      "errors_s": 6284,
+      "pool_wait_s": 6275,
+      "db_lock_ms": 33,
+      "external_p99_ms": 160,
+      "old_requests": 5000,
+      "new_requests": 5000,
+      "old_5xx_bps": 60,
+      "new_5xx_bps": 880,
+      "required_columns": [
+        "id",
+        "region"
+      ],
+      "available_columns": [
+        "id",
+        "region",
+        "state"
+      ]
+    }
+  }
+}

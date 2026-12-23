@@ -1,0 +1,18 @@
+{
+  "server": 160002,
+  "locked": {
+    "free": false,
+    "idle_in_transaction": 1,
+    "connected": true
+  },
+  "rollback": {
+    "free": true,
+    "idle_in_transaction": 0,
+    "connected": true
+  },
+  "closed": {
+    "free": true,
+    "idle_in_transaction": 0,
+    "connected": false
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "note": "Descriptive only. Mixed clients possible. Missing observations excluded from timing claims. Check individual trials.",
+  "runs": [
+    {
+      "versions": {
+        "client": "v1.35.0",
+        "server": "v1.37.0",
+        "supported_skew": false
+      },
+      "capture_ids": {
+        "close": "b91746ac699f1b536c18a7d2da6a764829afddc758bff9badb9c2742f3159a30",
+        "ignore": "65cb3359bf07c50bf6b47da1e4bfe514f5208109caf0d1d5a844fcaa856bfdad",
+        "job": "fa4c004475afbb69563ae9738e04152587b69592919c7023c4d6e1ace46d4e76"
+      },
+      "sha256": {
+        "close.json": "c4b8e329a221eb406e74b9c68fe6da7840c4c9a2175534f7b79ed8a17aa56602",
+        "ignore.json": "630d137ae7bf5510c40aae9a47f74c780042e4c7cdc4e1f38a6a175653ee551f",
+        "job.json": "8e91d56deed94ba79f142f8625c271c5cfa6161264972935a7157fd012e8941f",
+        "version.json": "07f466bd19f08043fe79e90e47fffea2caa703063af6434219f7a0cc0255406f"
+      },
+      "modes": {
+        "close": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 165,
+          "status_ms": 551,
+          "last_blocked_before_free_ms": [
+            1,
+            322
+          ],
+          "first_free_ms": [
+            548,
+            692
+          ],
+          "first_gone_return_ms": 1467,
+          "free_return_minus_status_ms": 141,
+          "blocked_again": false,
+          "probe_count": 4
+        },
+        "ignore": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 96,
+          "status_ms": 510,
+          "last_blocked_before_free_ms": [
+            30013,
+            30225
+          ],
+          "first_free_ms": [
+            30472,
+            30745
+          ],
+          "first_gone_return_ms": 31388,
+          "free_return_minus_status_ms": 30235,
+          "blocked_again": false,
+          "probe_count": 85
+        },
+        "job": {
+          "owner": "JOB",
+          "undo_ms": 99,
+          "status_ms": 554,
+          "last_blocked_before_free_ms": [
+            5603,
+            5758
+          ],
+          "first_free_ms": null,
+          "first_gone_return_ms": 1065,
+          "free_return_minus_status_ms": null,
+          "blocked_again": false,
+          "probe_count": 16,
+          "cleanup_start_ms": 5809,
+          "cleanup_probe": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "versions": {
+        "client": "v1.38.0",
+        "server": "v1.37.0",
+        "supported_skew": true
+      },
+      "capture_ids": {
+        "close": "2d4fffa9f62e59a5d8767043af9d97c4ab712584e85d8c57caadb1935fbf30b6",
+        "ignore": "fb2670740e486f119d903c8491cc25ad282756d60533274618ae8fada11669f4",
+        "job": "6ecb5f3e08d746355660056b6aa837e1c4750684256fe7a09ec7674b80d1e13a"
+      },
+      "sha256": {
+        "close.json": "0d76be5ddf2f2281985e2d7dfd7fc60042022a77079470a388dccbb3b5e1dff3",
+        "ignore.json": "c9933bef561311d0d515c4e6e5fbe90c6fc644eb3d3c4e7cbc6f5a6e18e1bad7",
+        "job.json": "7e741cdb386b35c14e06b64cdf0564317d50ce0aa28161f77a2d9d1dc59b19b8",
+        "version.json": "1b42c8acc79af1c5190a75043fa2fe10bea0dd7506caf292894fa73c64b17670"
+      },
+      "modes": {
+        "close": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 90,
+          "status_ms": 403,
+          "last_blocked_before_free_ms": [
+            1,
+            185
+          ],
+          "first_free_ms": [
+            393,
+            661
+          ],
+          "first_gone_return_ms": 1126,
+          "free_return_minus_status_ms": 258,
+          "blocked_again": false,
+          "probe_count": 3
+        },
+        "ignore": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 85,
+          "status_ms": 552,
+          "last_blocked_before_free_ms": [
+            30359,
+            30499
+          ],
+          "first_free_ms": [
+            30720,
+            30862
+          ],
+          "first_gone_return_ms": 31236,
+          "free_return_minus_status_ms": 30310,
+          "blocked_again": false,
+          "probe_count": 86
+        },
+        "job": {
+          "owner": "JOB",
+          "undo_ms": 92,
+          "status_ms": 450,
+          "last_blocked_before_free_ms": [
+            5472,
+            5626
+          ],
+          "first_free_ms": null,
+          "first_gone_return_ms": 1914,
+          "free_return_minus_status_ms": null,
+          "blocked_again": false,
+          "probe_count": 15,
+          "cleanup_start_ms": 5700,
+          "cleanup_probe": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "versions": {
+        "client": "v1.38.0",
+        "server": "v1.37.0",
+        "supported_skew": true
+      },
+      "capture_ids": {
+        "close": "d3b65c7d03eea81fc0c5974899cb0e899b7b6cac83c9c1776eaaf74fb0ccc7ea",
+        "ignore": "d296782645a278b751988ca9a5493ac0bc7ab54873077e0f466982b982bc69cc",
+        "job": "b22f6fa0b1f63e34d010213d6cfc3edebb2298ab9968cb4fcb095a62a2c09bbb"
+      },
+      "sha256": {
+        "close.json": "0428a5621efc7b52097402341805b83b373da589a4ea2220beec6d3b4e3aa3e2",
+        "ignore.json": "9bcb1a9bfaf605f8f4dc55152f9efb3cf32fb37009f99c1034b7b471432e83db",
+        "job.json": "5697d124fa2a0acad4037005929d4f325962d03acc1f711facda170b628d2ea2",
+        "version.json": "1b42c8acc79af1c5190a75043fa2fe10bea0dd7506caf292894fa73c64b17670"
+      },
+      "modes": {
+        "close": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 96,
+          "status_ms": 595,
+          "last_blocked_before_free_ms": [
+            1,
+            196
+          ],
+          "first_free_ms": [
+            426,
+            624
+          ],
+          "first_gone_return_ms": 1025,
+          "free_return_minus_status_ms": 29,
+          "blocked_again": false,
+          "probe_count": 3
+        },
+        "ignore": {
+          "owner": "TARGET_REPLICA_SET",
+          "undo_ms": 75,
+          "status_ms": 471,
+          "last_blocked_before_free_ms": [
+            30164,
+            30291
+          ],
+          "first_free_ms": [
+            30496,
+            30616
+          ],
+          "first_gone_return_ms": 31372,
+          "free_return_minus_status_ms": 30145,
+          "blocked_again": false,
+          "probe_count": 82
+        },
+        "job": {
+          "owner": "JOB",
+          "undo_ms": 107,
+          "status_ms": 448,
+          "last_blocked_before_free_ms": [
+            5416,
+            5584
+          ],
+          "first_free_ms": null,
+          "first_gone_return_ms": 980,
+          "free_return_minus_status_ms": null,
+          "blocked_again": false,
+          "probe_count": 16,
+          "cleanup_start_ms": 5645,
+          "cleanup_probe": [
+            false,
+            true
+          ]
+        }
+      }
+    }
+  ],
+  "first_free_return_minus_status": {
+    "close": {
+      "observed": 3,
+      "total": 3,
+      "median_gap_ms": 141
+    },
+    "ignore": {
+      "observed": 3,
+      "total": 3,
+      "median_gap_ms": 30235
+    },
+    "job": {
+      "observed": 0,
+      "total": 3,
+      "median_gap_ms": null
+    }
+  },
+  "original_check": "Byte-identical"
+}

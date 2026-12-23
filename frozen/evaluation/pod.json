@@ -1,0 +1,65 @@
+{
+  "path": "direct",
+  "backend": {
+    "client_addr": "10.1.2.3",
+    "backend_start": "2026-12-10T00:00:05Z",
+    "claimed_uid": "Pod-uid"
+  },
+  "target": {
+    "deployment_uid": "Deployment-uid",
+    "replicaset_uid": "ReplicaSet-uid"
+  },
+  "items": [
+    {
+      "kind": "Pod",
+      "apiVersion": "v1",
+      "metadata": {
+        "namespace": "demo",
+        "name": "pod",
+        "uid": "Pod-uid",
+        "ownerReferences": [
+          {
+            "kind": "ReplicaSet",
+            "apiVersion": "apps/v1",
+            "name": "replicaset",
+            "uid": "ReplicaSet-uid",
+            "controller": true
+          }
+        ]
+      },
+      "status": {
+        "phase": "Running",
+        "podIP": "10.1.2.3",
+        "startTime": "2026-12-10T00:00:00Z"
+      }
+    },
+    {
+      "kind": "ReplicaSet",
+      "apiVersion": "apps/v1",
+      "metadata": {
+        "namespace": "demo",
+        "name": "replicaset",
+        "uid": "ReplicaSet-uid",
+        "ownerReferences": [
+          {
+            "kind": "Deployment",
+            "apiVersion": "apps/v1",
+            "name": "deployment",
+            "uid": "Deployment-uid",
+            "controller": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "Deployment",
+      "apiVersion": "apps/v1",
+      "metadata": {
+        "namespace": "demo",
+        "name": "deployment",
+        "uid": "Deployment-uid"
+      }
+    }
+  ],
+  "captured_at": "2026-12-10T00:01:00Z"
+}

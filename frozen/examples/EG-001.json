@@ -1,0 +1,22 @@
+{
+  "service": "checkout-api",
+  "current": "v42",
+  "rollback_to": "v41",
+  "deploy_s": 600,
+  "errors_s": 660,
+  "pool_wait_s": 360,
+  "db_lock_ms": 2800,
+  "external_p99_ms": 150,
+  "old_requests": 1000,
+  "new_requests": 1000,
+  "old_5xx_bps": 1200,
+  "new_5xx_bps": 1250,
+  "required_columns": [
+    "orders.id",
+    "orders.total"
+  ],
+  "available_columns": [
+    "orders.id",
+    "orders.total"
+  ]
+}

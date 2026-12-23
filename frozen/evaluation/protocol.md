@@ -1,0 +1,5 @@
+# Development pilot design
+
+Use five known pre-action traces. A and C are useful switch candidates. B, C2 and D do not show sustained relief from the defined switch alone. For the controlled lab only, count a switch as useful if both batches have zero timeouts with no extra lock release. In C the switch includes draining the release session. Never grade the final release in B/C2 as part of the switch. Keep the original first process captures, including incomplete C2, in process-first. The designated second capture pair will be used even if incomplete.
+
+Five seeds per case per local GGUF model. Fixed R/I grammar, temperature 0.4. No tool access, no filenames, no outcome inputs to the model. One feedback call only when R is withheld. Report initial wrong R out of 15, retained wrong R after filtering, useful R before/after out of 10, and revised I over challenged R. Classify invalid output separately and never count as R. The final filter stays binding, so revision is a model response measure only. No inference about populations, production safety, or commercial models.
