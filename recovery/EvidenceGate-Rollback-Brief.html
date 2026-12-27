@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'" http-equiv="Content-Security-Policy"/>
+<title>EvidenceGate | Rollback review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:870px;padding:4vw;background:#f6f7f3;color:#14343a;font:16px/1.5 system-ui,sans-serif}
+header,footer,small{font:bold 12px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase;color:#13665e}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;border-block:1px solid #94afa8;padding:12px 0}
+h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;line-height:1.08;margin:22px 0 14px}
+h2{font-size:1.25em;line-height:1.22;margin:8px 0}p{margin:9px 0 16px}
+details,section{background:white;border:1px solid #bdd2ca;border-radius:8px;margin:16px 0;overflow:hidden;break-inside:avoid}
+summary{background:#123d43;color:#fff;padding:10px 16px;font-weight:bold;cursor:pointer}
+article,section{padding:16px}aside{margin-top:12px;background:#e7f6ed;border-left:3px solid #008469;padding:10px}
+table{width:100%;border-collapse:collapse;font-size:.91em;font-variant-numeric:tabular-nums}
+th,td{padding:6px 2px;text-align:right;border-bottom:1px solid #d7e0de}th:first-child,td:first-child{text-align:left}
+@media(max-width:520px){body{font-size:14px}table{font-size:12px}article{padding:11px}small{font-size:10px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;padding:0;font-size:12.5px;print-color-adjust:exact}h1{font-size:30px}details::details-content{content-visibility:visible}details:last-child{break-before:page}th,td{padding:4px}summary{break-after:avoid}article{padding:9px 13px}summary::marker{content:""}}
+</style>
+<header><b>EvidenceGate / 01</b><span>Takuma Ishii · Lab review</span></header>
+<h1>Rollback succeeded.<br/>Could the next write proceed?</h1>
+<p>In all three trials where the worker ignored TERM, a probe that started <strong>at least 29.503 seconds after rollout success</strong> still found the row blocked. Keep the affected operation open for verification.</p>
+<main><details open=""><summary>TERM ignored</summary><article><small>TERM ignored / ms relative to rollout</small><h2>The row was still blocked after rollout.</h2><p>A free probe came later in each trial. The time of release remains between observations.</p><table><thead><tr><th>Trial</th><th>Last blocked start<br/>after rollout</th><th>First free window<br/>start → end</th></tr></thead><tbody><tr><td>01</td><td>+29,503</td><td>+29,962 → +30,235</td></tr><tr><td>02</td><td>+29,807</td><td>+30,168 → +30,310</td></tr><tr><td>03</td><td>+29,693</td><td>+30,025 → +30,145</td></tr></tbody></table><aside><strong>Application owner</strong> · Test transaction cleanup during shutdown in staging. Verify the intended write and its persisted outcome.</aside></article></details>
+<details open=""><summary>Independent Job</summary><article><small>Independent Job / ms relative to rollout</small><h2>The old pod disappeared. Contention continued.</h2><p>Every run included a blocked probe that began after the old pod was observed gone. Cleanup is excluded.</p><table><thead><tr><th>Trial</th><th>Last blocked start<br/>after rollout</th><th>First free window<br/>start → end</th></tr></thead><tbody><tr><td>01</td><td>+5,049</td><td>Unobserved</td></tr><tr><td>02</td><td>+5,022</td><td>Unobserved</td></tr><tr><td>03</td><td>+4,968</td><td>Unobserved</td></tr></tbody></table><aside><strong>DB owner</strong> · Check independent workers and the wait chain before repeating rollback. The lab used a known holder.</aside></article></details>
+<details open=""><summary>Graceful exit</summary><article><small>Graceful exit / ms relative to rollout</small><h2>The first successful probe crossed the boundary.</h2><p>Each first free probe began before rollout acknowledgement and returned after it. Event order remains unresolved.</p><table><thead><tr><th>Trial</th><th>Last blocked start<br/>after rollout</th><th>First free window<br/>start → end</th></tr></thead><tbody><tr><td>01</td><td>Unobserved</td><td>-3 → +141</td></tr><tr><td>02</td><td>Unobserved</td><td>-10 → +258</td></tr><tr><td>03</td><td>Unobserved</td><td>-169 → +29</td></tr></tbody></table><aside><strong>SRE</strong> · Use a fresh probe entirely after acknowledgement. Check for recurrence across the agreed observation window.</aside></article></details></main>
+<section style="margin-top:30px"><small>Verification checklist</small><h2>Four questions before incident closure</h2>
+<ol><li>Which write must succeed, and what result should persist?</li><li>Which workload and connection path reach the target row?</li><li>Did the probe start after rollback acknowledgement?</li><li>Who checks for recurrence, and for how long?</li></ol>
+<aside><strong>Decision rule</strong> · Keep the incident open when the affected operation still fails or its outcome is unknown. Use a fresh observation to resolve overlapping timestamps.</aside></section>
+<footer>EvidenceGate   /   v1.1.0    ·    9 kind trials    ·    Direct PostgreSQL</footer>
+<p>Client timing includes transport. Samples bound individual observations. Exact release times and uninterrupted lock durations remain unknown. Trial 1 used kubectl 1.35 with Kubernetes 1.37, outside supported skew. The lab had no business traffic or proxy.</p>
+</html>
