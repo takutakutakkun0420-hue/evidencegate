@@ -1,0 +1,2 @@
+{"path":"direct","rollout_ms":500,"old_pod_gone_ms":800,
+ "probes":[[450,560,"free"],[610,660,"free"],[910,980,"blocked"],[1210,1270,"blocked"]]}

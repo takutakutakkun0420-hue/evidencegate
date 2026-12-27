@@ -2,6 +2,8 @@
 
 In **3 of 3** ignored-SIGTERM trials, a SQL probe started at least **29.503 seconds after rollout success** still found the row blocked. Only the direct database check could answer that question in this lab.
 
+**Planning a rollback or reviewing an incident?** [See the decision table for nine trials](recovery/sample.md) · [Verification method and offline comparison](recovery/README.md)
+
 [01 · Kubernetes experiment](docs/rollback.md) · [02 · Human review policy](docs/review.md) · [Nine measurements](records/summary.json)
 
 ![Response gaps in milliseconds](docs/comparison.svg)
